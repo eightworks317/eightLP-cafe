@@ -691,7 +691,7 @@
     }
   };
 
-  var priorityOrder = ["A", "B", "C"];
+  var priorityOrder = ["A", "B", "C", "D"];
 
   var currentIndex = 0;
   var answers = new Array(questions.length).fill(null);
@@ -748,7 +748,7 @@
   }
 
   function showResult() {
-    var scores = { A: 0, B: 0, C: 0 };
+    var scores = { A: 0, B: 0, C: 0, D: 0 };
     answers.forEach(function (ansIndex, qIndex) {
       if (ansIndex === null) { return; }
       var cat = questions[qIndex].options[ansIndex].cat;
@@ -756,7 +756,7 @@
     });
 
     // 同点の場合は、最後の質問（4問目）で選んだものを優先します。
-    // それでも決まらない場合のみ、A→B→Cの順を採用します。
+    // それでも決まらない場合のみ、A→B→C→Dの順を採用します。
     var lastCat = null;
     var lastAnswerIndex = answers[answers.length - 1];
     if (lastAnswerIndex !== null) {
