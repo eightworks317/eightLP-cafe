@@ -3,2305 +3,769 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>コンセプトLP 一覧｜eight株式会社</title>
-<meta name="description" content="eight株式会社が秋田の喫茶店・珈琲店に向けて独自に制作したコンセプトLPの社内確認用一覧です。店舗様からのご依頼で制作したものではありません。">
+<title>ジョリー・コアン｜とけていくアイスと、コーヒーフロート。｜提案用ページ</title>
+<meta name="description" content="大阪・西区江戸堀、肥後橋駅すぐの昔ながらの純喫茶「ジョリー・コアン」。クラッシュアイス入りのコーヒーに、バニラアイスが少しずつとけていくコーヒーフロート。高級感のある内装と、落ち着いた空気。">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#2b2f36">
+<meta name="theme-color" content="#1f2630">
 <style>
-:root{
-  --bg:#fcfbf9; --surface:#f2f0ec; --text:#22252a; --muted:#565b63;
-  --accent:#2b2f36; --accent-soft:#e8e9ec; --border:#ddd9d2;
-  --warn:#fbf6ec; --warn-border:#c9b892;
-  --font-mincho:"Yu Mincho","YuMincho","Hiragino Mincho ProN","游明朝",serif;
-  --font-gothic:"Yu Gothic","YuGothic","Hiragino Kaku Gothic ProN","メイリオ",sans-serif;
-}
-*,*::before,*::after{box-sizing:border-box;}
-html{-webkit-text-size-adjust:100%;}
-body{margin:0;background:var(--bg);color:var(--text);
-  font-family:var(--font-gothic);font-size:16px;line-height:1.9;overflow-wrap:break-word;}
-a{color:var(--accent);}
-a:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
-h1,h2,h3{font-family:var(--font-mincho);font-weight:600;line-height:1.5;}
-h1{font-size:clamp(24px,6vw,36px);margin:0 0 12px;}
-h2{font-size:clamp(19px,4.6vw,25px);margin:0 0 16px;}
-h3{font-size:clamp(16px,3.6vw,18px);margin:0 0 4px;}
-p{margin:0 0 16px;}
-.wrap{width:100%;max-width:960px;margin:0 auto;padding:0 16px;}
-section{padding:48px 0;}
-.eyebrow{display:inline-block;font-size:13px;letter-spacing:.18em;color:var(--muted);margin-bottom:8px;}
-.lead{color:var(--muted);}
-.surface{background:var(--surface);}
-.skip-link{position:absolute;left:-9999px;top:0;background:#fff;color:var(--accent);padding:12px 16px;z-index:20;}
-.skip-link:focus{left:0;}
-.masthead{background:var(--accent);color:#fff;padding:12px 0;font-size:13px;line-height:1.7;}
-.masthead strong{letter-spacing:.14em;}
-.intro{padding-top:44px;}
-.intro h1 span{display:block;font-family:var(--font-gothic);font-size:clamp(12px,3vw,14px);
-  letter-spacing:.2em;color:var(--muted);font-weight:400;margin-bottom:10px;}
-.notice{background:var(--warn);border:1px solid var(--warn-border);border-left:4px solid var(--warn-border);
-  border-radius:4px;padding:18px;margin:0 0 8px;}
-.notice h2{font-size:17px;margin:0 0 10px;font-family:var(--font-gothic);}
-.notice p{font-size:15px;line-height:1.85;margin-bottom:10px;}
-.notice p:last-child{margin-bottom:0;}
-.meta{background:#fff;border:1px solid var(--border);border-radius:6px;padding:20px;margin:0 0 8px;}
-.meta dl{margin:0;display:grid;grid-template-columns:1fr;gap:4px 16px;}
-@media(min-width:600px){.meta dl{grid-template-columns:auto 1fr;}}
-.meta dt{font-size:14px;color:var(--muted);letter-spacing:.06em;}
-.meta dd{margin:0 0 10px;font-size:15px;}
-@media(min-width:600px){.meta dd{margin-bottom:4px;}}
-.meta code{background:var(--accent-soft);padding:2px 6px;border-radius:3px;font-size:14px;}
-.list{display:grid;grid-template-columns:1fr;gap:12px;}
-@media(min-width:720px){.list{grid-template-columns:repeat(2,1fr);}}
-.item{background:#fff;border:1px solid var(--border);border-radius:6px;
-  padding:18px;min-width:0;display:flex;flex-direction:column;}
-.item .place{font-size:13px;letter-spacing:.08em;color:var(--muted);margin-bottom:4px;display:block;}
-.item h3{min-height:1.5em;}
-.item .slug{display:inline-block;align-self:flex-start;font-size:12px;letter-spacing:.04em;
-  color:var(--muted);background:var(--accent-soft);border-radius:3px;padding:2px 8px;margin-bottom:10px;}
-.item p{font-size:14px;color:var(--muted);margin-bottom:14px;}
-.item .go{margin-top:auto;}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;
-  padding:12px 20px;border-radius:4px;border:1px solid var(--accent);
-  font-size:15px;text-decoration:none;background:#fff;color:var(--accent);}
-.btn:hover{background:var(--accent-soft);}
-.btn-primary{background:var(--accent);color:#fff;border-color:var(--accent);}
-.btn-primary:hover{background:#14171c;color:#fff;border-color:#14171c;}
-.app-box{background:#fff;border:1px solid var(--border);border-radius:6px;padding:24px 20px;}
-.app-box ul{margin:0 0 20px;padding-left:1.2em;}
-.app-box li{margin-bottom:8px;font-size:15px;color:var(--muted);}
-.site-footer{background:var(--accent);color:#fff;padding:36px 0;font-size:14px;}
-.site-footer p{margin-bottom:8px;}
-.site-footer p:last-child{margin-bottom:0;}
-@media(prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}}
+  :root {
+    --color-primary: #1f2630;      /* 落ち着いた純喫茶の、深い紺色 */
+    --color-secondary: #fbf6ee;    /* ミルクの白 */
+    --color-roast: #a8763e;         /* コーヒーフロートの、琥珀色 */
+    --color-roast-text: #86582a;    /* 明るい地の上に置く文字用 */
+    --color-roast-btn: #6c4520;     /* 白文字をのせるボタンの地色 */
+    --color-warm: #4a6a7a;         /* クラッシュアイスの、青みの色 */
+    --color-warm-text: #3a5462;
+    --color-surface: #f4eee6;
+    --color-proposal: #ebe3d9;
+    --color-proposal-border: #a39385;
+    --color-text: #261b17;
+    --color-muted: #54473f;
+    --color-border: #e3d7ca;
+    --font-serif: "Yu Mincho", "Hiragino Mincho ProN", "游明朝", serif;
+    --font-sans: "Yu Gothic", "Hiragino Kaku Gothic ProN", "メイリオ", sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+
+  /* ★2026-12-21：背景にうっすら「フロートのグラス」の柄を入れています。
+     コーヒーフロートにちなんで、間をあけて並べています。
+     ・濃さ　：stroke-opacity の数字（0.09）。1 に近いほど濃くなります
+     ・柄の大きさ：background-size の 60px 60px
+     ※ 色を敷いている節（強み／週末／診断）には出ません。 */
+  body {
+    margin: 0;
+    background-color: var(--color-secondary);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%231f2630' stroke-opacity='0.09' stroke-width='0.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 8 l2 18 h8 l2 -18 z M11 12 a5 4 0 0 1 10 0'/%3E%3Cpath d='M36 40 h14 v6 a7 7 0 0 1 -14 0 z'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 60px 60px;
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 16px; line-height: 1.8; overflow-x: hidden;
+  }
+
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+
+  .container {
+    width: 100%; max-width: 960px; margin: 0 auto;
+    padding-left: clamp(14px, 4vw, 32px); padding-right: clamp(14px, 4vw, 32px);
+  }
+
+  .skip-link {
+    position: absolute; left: -999px; top: 0;
+    background: var(--color-roast-btn); color: #fff;
+    padding: 10px 16px; z-index: 200; border-radius: 0 0 6px 0;
+  }
+  .skip-link:focus { left: 0; }
+
+  a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
+    outline: 3px solid var(--color-roast); outline-offset: 3px;
+  }
+
+  /* ---------- 提案用ラベル ---------- */
+  .proposal-bar {
+    background: var(--color-primary); color: var(--color-secondary);
+    text-align: center; padding: 8px 14px;
+    font-size: clamp(12px, 3vw, 13px); letter-spacing: 0.06em; line-height: 1.5;
+  }
+
+  /* ---------- ファーストビュー ---------- */
+  .hero {
+    position: relative; min-height: 100svh;
+    display: flex; flex-direction: column; justify-content: flex-end;
+    padding: 96px 0 56px; background: var(--color-primary); overflow: hidden;
+  }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(31,38,48,0.40) 0%, rgba(31,38,48,0.60) 55%, rgba(31,38,48,0.88) 100%);
+  }
+  .hero-inner { position: relative; z-index: 2; }
+  .hero-eyebrow {
+    font-size: clamp(12px, 3vw, 13px); letter-spacing: 0.16em;
+    color: var(--color-secondary); margin: 0 0 14px;
+  }
+  .hero h1 {
+    font-family: var(--font-serif); font-weight: 500;
+    font-size: clamp(27px, 7.6vw, 45px); line-height: 1.4;
+    margin: 0 0 18px; color: var(--color-secondary); overflow-wrap: anywhere;
+  }
+  .hero-lead {
+    font-size: clamp(14px, 3.8vw, 17px); max-width: 34em;
+    margin: 0 0 30px; color: var(--color-secondary);
+  }
+  .hero-tags {
+    display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 30px;
+    font-size: 12px; letter-spacing: 0.08em; color: var(--color-secondary);
+  }
+  .hero-tags span {
+    border: 1px solid rgba(248,246,241,0.5);
+    border-radius: 999px; padding: 6px 14px; background: rgba(31,38,48,0.35);
+  }
+
+  .cta-group { display: flex; flex-direction: column; gap: 12px; max-width: 340px; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center;
+    min-height: 48px; padding: 12px 20px; border-radius: 6px;
+    text-decoration: none; font-size: 15px; letter-spacing: 0.02em;
+    border: 1px solid transparent; text-align: center; line-height: 1.4;
+  }
+  .btn-primary { background: var(--color-roast-btn); color: #fff; }
+  .btn-outline { background: transparent; border-color: var(--color-primary); color: var(--color-primary); }
+  .hero .btn-primary { background: var(--color-secondary); color: var(--color-primary); }
+  .hero .btn-outline { border-color: var(--color-secondary); color: var(--color-secondary); background: rgba(31,38,48,0.25); }
+  @media (min-width: 560px) { .cta-group { flex-direction: row; max-width: none; } }
+
+  /* ---------- 共通 ---------- */
+  section { padding: clamp(48px, 9vw, 88px) 0; }
+  .section-alt { background: var(--color-surface); }
+  .eyebrow { font-size: 12px; letter-spacing: 0.14em; color: var(--color-roast-text); margin: 0 0 10px; }
+  h2 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(22px, 6vw, 30px); margin: 0 0 20px; line-height: 1.5; }
+  h3 { font-family: var(--font-serif); font-weight: 500; font-size: clamp(17px, 4.6vw, 20px); margin: 0 0 10px; line-height: 1.6; }
+  p { margin: 0 0 14px; }
+  .lead-text { max-width: 40em; color: var(--color-muted); }
+  .source-note { font-size: .85em; opacity: .8; margin-top: 1.2em; }
+
+  /* ---------- 店名の由来 ---------- */
+  .name-origin {
+    margin: 26px 0 0; padding: 22px 24px;
+    background: var(--color-secondary);
+    border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-roast);
+    border-radius: 0 12px 12px 0;
+  }
+  .name-origin .en {
+    font-family: var(--font-serif); font-size: clamp(18px, 4.8vw, 24px);
+    letter-spacing: .04em; margin: 0 0 8px; display: block; color: var(--color-roast-text);
+  }
+  .name-origin .ja { font-size: 14.5px; color: var(--color-muted); margin: 0; }
+
+  blockquote.quote {
+    margin: 26px 0 0; padding: 20px 22px;
+    background: var(--color-secondary);
+    border-left: 4px solid var(--color-warm);
+    border-top: 1px solid var(--color-border);
+    border-right: 1px solid var(--color-border);
+    border-bottom: 1px solid var(--color-border);
+    border-radius: 0 10px 10px 0;
+    font-family: var(--font-serif);
+    font-size: clamp(15px, 4vw, 17px); line-height: 1.9;
+  }
+  blockquote.quote cite {
+    display: block; margin-top: 10px; font-family: var(--font-sans);
+    font-style: normal; font-size: 12.5px; color: var(--color-muted);
+  }
+
+  /* ---------- カード ---------- */
+  .card-grid { display: grid; grid-template-columns: 1fr; gap: 18px; margin-top: 28px; }
+  @media (min-width: 700px) {
+    .card-grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .card-grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+  }
+  .card {
+    background: var(--color-secondary); border: 1px solid var(--color-border);
+    border-radius: 10px; padding: 22px; min-width: 0;
+    box-shadow: 0 2px 10px rgba(31,38,48,0.05);
+  }
+  .card .num { font-size: 12px; color: var(--color-roast-text); letter-spacing: 0.1em; display: block; margin-bottom: 10px; }
+  .card p { font-size: 14.5px; color: var(--color-text); margin-bottom: 8px; }
+  .card .value {
+    font-size: 13.5px; color: var(--color-muted);
+    border-top: 1px dashed var(--color-border); padding-top: 10px; margin-top: 10px;
+  }
+  .card-photo { border-radius: 8px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; margin-bottom: 14px; }
+
+  /* 横に3枚並べたときのそろえ方
+     ① 下端をそろえる作り（subgrid が使えないブラウザ用の保険）
+     このページの見出しは1行が文字サイズの1.6倍なので、2行ぶんは 3.2em です。 */
+  @media (min-width: 700px) {
+    .card-grid.cols-3 .card { display: flex; flex-direction: column; }
+    .card-grid.cols-3 .card h3 { line-height: 1.6; min-height: 3.2em; }
+    .card-grid.cols-3 .card .value { margin-top: auto; }
+  }
+  /* ② ラベル・見出し・本文・価値の4つを、それぞれ別々に高さをそろえます。 */
+  @supports (grid-template-rows: subgrid) {
+    @media (min-width: 700px) {
+      #strengths .card-grid.cols-3 .card { display: grid; grid-template-rows: subgrid; grid-row: span 5; }
+      #ways .card-grid.cols-3 .card { display: grid; grid-template-rows: subgrid; grid-row: span 4; }
+      .card-grid.cols-3 .card h3 { min-height: 0; margin-bottom: 0; }
+      .card-grid.cols-3 .card .value { margin-top: 0; align-self: start; }
+      .card-grid.cols-3 .card p { margin-bottom: 0; }
+      .card-grid.cols-3 .card .num { margin-bottom: 0; }
+      .card-grid.cols-3 .card { row-gap: 10px; }
+    }
+  }
+
+  /* ---------- ストーリー ---------- */
+  .story { display: grid; gap: 24px; }
+  /* 横に並べたとき、写真をとなりの文章と同じ高さまで伸ばします。 */
+  @media (min-width: 760px) {
+    .story { grid-template-columns: 1fr 1fr; align-items: stretch; }
+    .story-photo { height: 100%; min-height: 300px; aspect-ratio: auto; }
+  }
+  .story-photo { border-radius: 10px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; min-width: 0; }
+  .concept-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 22px; }
+  .concept-gallery img { border-radius: 10px; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; min-width: 0; }
+
+  /* ---------- 献立 ---------- */
+  .dish-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 28px; }
+  @media (min-width: 620px) { .dish-grid { grid-template-columns: repeat(2, 1fr); } }
+  .dish {
+    background: var(--color-secondary); border: 1px solid var(--color-border);
+    border-left: 4px solid var(--color-roast); border-radius: 0 8px 8px 0;
+    padding: 18px 20px; min-width: 0;
+  }
+  .dish.is-warm { border-left-color: var(--color-warm); }
+  .dish .tag { font-size: 12px; letter-spacing: .08em; color: var(--color-roast-text); display: block; }
+  .dish.is-warm .tag { color: var(--color-warm-text); }
+  .dish .name { font-family: var(--font-serif); font-size: 19px; margin: 2px 0 6px; display: block; }
+  .dish .price { font-size: 15px; font-weight: 700; margin: 0 0 8px; }
+  .dish .desc { font-size: 14px; color: var(--color-muted); margin: 0; }
+
+  .tag-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; padding: 0; list-style: none; }
+  .tag-list li {
+    font-size: 13.5px; color: var(--color-muted);
+    border: 1px solid var(--color-border); background: var(--color-secondary);
+    border-radius: 999px; padding: 5px 14px;
+  }
+
+  /* ---------- 地域の節 ---------- */
+  .highlight { background: var(--color-primary); color: var(--color-secondary); }
+  .highlight .eyebrow { color: #f2dcb0; }  /* 暗い地の上の、バニラの明るい色 */
+  .highlight-grid { display: grid; gap: 28px; align-items: center; }
+  @media (min-width: 760px) { .highlight-grid { grid-template-columns: 1.1fr 1fr; } }
+  .highlight-visual {
+    border-radius: 10px; aspect-ratio: 4 / 3; width: 100%;
+    object-fit: cover; border: 1px solid rgba(255,255,255,0.15);
+  }
+  .highlight-list { list-style: none; padding: 0; margin: 18px 0 24px; font-size: 14.5px; }
+  .highlight-list li { padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.15); }
+  .highlight-list li:first-child { border-top: none; }
+  .highlight-list b { display: block; margin-bottom: 4px; font-size: 13px; color: #f0c890; letter-spacing: 0.04em; }
+
+  /* ---------- 一覧表 ---------- */
+  .info-list {
+    list-style: none; padding: 0; margin: 24px 0 0;
+    display: grid; gap: 0; border-top: 1px solid var(--color-border);
+  }
+  .info-list li {
+    display: grid; grid-template-columns: 120px 1fr; gap: 12px;
+    padding: 14px 0; border-bottom: 1px solid var(--color-border); font-size: 14.5px;
+  }
+  .info-list .term { color: var(--color-muted); font-size: 13px; letter-spacing: 0.04em; }
+  .info-list a { overflow-wrap: anywhere; text-decoration: underline; }
+
+  /* ---------- 試作（診断） ---------- */
+  .proposal-section {
+    background: var(--color-proposal);
+    border-top: 3px solid var(--color-proposal-border);
+    border-bottom: 3px solid var(--color-proposal-border);
+  }
+  .proposal-tag {
+    display: inline-block; font-size: 12px; letter-spacing: 0.1em;
+    background: var(--color-proposal-border); color: #16211f;
+    padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  .proposal-note {
+    background: var(--color-secondary); border: 1px solid var(--color-proposal-border);
+    border-radius: 8px; padding: 14px 16px; font-size: 13.5px;
+    color: var(--color-muted); margin: 22px 0 30px; line-height: 1.75;
+  }
+  .quiz-app {
+    background: var(--color-secondary); border: 1px solid var(--color-border);
+    border-radius: 14px; padding: 22px; max-width: 640px;
+  }
+  .quiz-intro h3 { margin: 0 0 12px; font-size: 20px; }
+  .quiz-progress { font-size: 13px; color: var(--color-muted); margin-bottom: 12px; }
+  .quiz-question { font-size: 17px; font-weight: 700; margin: 0 0 12px; }
+  .quiz-options { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 10px; }
+  .quiz-option {
+    width: 100%; text-align: left; padding: 14px 16px; min-height: 44px;
+    border: 1.5px solid var(--color-border); border-radius: 8px;
+    background: var(--color-surface); font-size: 15px;
+    font-family: inherit; color: var(--color-text); cursor: pointer;
+  }
+  .quiz-option[aria-pressed="true"] { border-color: var(--color-roast); background: #e9ebf1; font-weight: 700; }
+  .quiz-option[aria-pressed="true"]::before { content: "✓ "; color: var(--color-roast-text); }
+  .quiz-nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 22px; }
+  .quiz-nav button { min-height: 44px; padding: 10px 20px; border-radius: 6px; font-size: 14px; font-family: inherit; cursor: pointer; }
+  #quizBack { background: transparent; border: 1px solid var(--color-border); color: var(--color-text); }
+  #quizNext { background: var(--color-roast-btn); border: 1px solid var(--color-roast-btn); color: #fff; }
+  #quizNext:disabled, #quizBack:disabled { opacity: .4; cursor: not-allowed; }
+  .quiz-warning { font-size: 13px; color: #a0432a; margin-top: 6px; min-height: 1.2em; }
+  .quiz-result h3 { font-size: 22px; margin: 0 0 6px; }
+  .quiz-result .result-summary { color: var(--color-muted); margin: 0 0 22px; }
+  .result-detail-list { list-style: none; padding: 0; margin: 0 0 22px; display: grid; gap: 4px; font-size: 14px; }
+  .result-detail-list dt { font-weight: 700; margin-top: 12px; }
+  .result-detail-list dd { margin: 2px 0 0; color: var(--color-muted); }
+  .quiz-result-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .quiz-start-btn {
+    min-height: 44px; padding: 12px 28px; background: var(--color-roast-btn);
+    color: #fff; border: none; border-radius: 6px; font-size: 15px; font-weight: 700; cursor: pointer;
+  }
+  .disclaimer-box {
+    font-size: 13px; line-height: 1.7; color: var(--color-muted);
+    background: var(--color-surface); border: 1px dashed var(--color-border);
+    border-radius: 8px; padding: 14px 16px; margin-top: 22px;
+  }
+
+  /* ---------- 最後のご案内 ---------- */
+  .final-cta { background: var(--color-primary); color: var(--color-secondary); text-align: center; }
+  .final-cta .cta-group { margin: 26px auto 0; justify-content: center; }
+  .final-cta .btn-outline { border-color: var(--color-secondary); color: var(--color-secondary); }
+
+  .site-footer {
+    padding: 32px 0 40px; text-align: center; font-size: 12.5px;
+    color: var(--color-muted); border-top: 1px solid var(--color-border);
+  }
+  .site-footer a { text-decoration: underline; }
+  .site-footer p { margin: 6px 0; }
+
+  @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }
 </style>
 </head>
 <body>
-<a class="skip-link" href="#main-content">本文へ移動する</a>
+<a class="skip-link" href="#main-content">本文へ移動</a>
 
-<div class="masthead">
-  <div class="wrap">
-    <strong>社内確認用</strong>｜ここに並ぶページは、すべて<strong>提案用に制作したもの</strong>です。各店舗の公式サイトではありません。
-  </div>
+<div class="proposal-bar" role="note">
+  CONCEPT LP ／ 店舗向け提案用ページです。本ページには未導入の新サービス提案・試作デモが含まれます。<br>
+  ※本ページの掲載画像は、店舗の世界観を表現したイメージ画像です。
 </div>
 
 <main id="main-content">
 
-<section class="intro">
-  <div class="wrap">
-    <p class="eyebrow">eight株式会社</p>
-    <h1><span>CONCEPT LP INDEX</span>コンセプトLP 一覧</h1>
-    <p class="lead">秋田市とその周辺の喫茶店・珈琲店について、公式サイトやオンラインストアで確認できる情報だけをもとに制作した、1ページ完結の紹介ページです。あわせて、コーヒー豆を選ぶための診断アプリを試作しています。</p>
-
-    <div class="meta">
-      <dl>
-        <dt>制作本数</dt><dd>269本（2026年12月22日時点）</dd>
-        <dt>置き場所</dt><dd><code>eightworks317 / eightLP-cafe</code></dd>
-        <dt>URLの形</dt><dd><code>eightworks317.github.io/eightLP-cafe/〈店のフォルダ名〉/</code></dd>
-        <dt>作り</dt><dd>1店舗＝1フォルダ。各フォルダに <code>index.html</code> と <code>images/</code></dd>
-      </dl>
+  <!-- ファーストビュー -->
+  <section class="hero">
+    <img class="hero-bg" src="images/01_hero_float_16x9.webp" alt="クラッシュアイス入りのコーヒーに、バニラアイスをのせたコーヒーフロートのイメージ画像" fetchpriority="high">
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="container hero-inner">
+      <p class="hero-eyebrow">ジョリー・コアン — 大阪・西区江戸堀</p>
+      <h1>とけていくアイスと、<br>コーヒーフロート。</h1>
+      <p class="hero-lead">
+        大阪・西区江戸堀、肥後橋駅のすぐ近くにある昔ながらの純喫茶です。
+        キリッと冷えたコーヒーに、バニラアイスが少しずつとけていくコーヒーフロート。
+        落ち着いた空気のなかで、肩ひじはらずにひと息。
+      </p>
+      <p class="hero-tags">
+        <span>コーヒーフロート</span>
+        <span>純喫茶</span>
+        <span>肥後橋・江戸堀</span>
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="#morning">コーヒーフロートを見る</a>
+        <a class="btn btn-outline" href="#proposal-quiz">ひと息診断を試す</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図を見る</a>
+      </div>
     </div>
+  </section>
 
-    <div class="notice">
-      <h2>はじめにお読みください</h2>
-      <p><strong>ここに並ぶページは、いずれも店舗様からのご依頼で制作したものではありません。</strong>eight株式会社が独自に制作した、提案用のページです。</p>
-      <p><strong>各店舗の公式サイトではありません。</strong>営業時間・価格・商品などの最新情報は、必ず各店舗の公式案内をご確認ください。</p>
-      <p><strong>写真はすべてAI生成のイメージ画像です。</strong>実際の店内・商品とは異なります。また、各ページには「現在提供されていないサービスの提案」が含まれており、そうと分かるよう明記しています。</p>
+  <!-- コンセプト -->
+  <section id="concept" aria-labelledby="concept-heading">
+    <div class="container">
+      <div class="story">
+        <div>
+          <p class="eyebrow">CONCEPT</p>
+          <h2 id="concept-heading">肥後橋のすぐそばの、<br>落ち着いた純喫茶</h2>
+          <p class="lead-text">
+            ジョリー・コアンは、大阪・西区江戸堀にある昔ながらの純喫茶です。
+            肥後橋駅のすぐ近くで、高級感のある内装の店内には、落ち着いた空気が流れています。
+            気さくに話しかけてもらえて和む、久しぶりに来ても好みを覚えてくれていた、と口コミで書かれています。
+          </p>
+
+          <div class="name-origin">
+            <span class="en">JOLIE COIN</span>
+            <p class="ja">肥後橋で、<strong>肩ひじはらずにひと息</strong>。</p>
+          </div>
+
+          <blockquote class="quote">
+            見た目も味わいも、ちょっとした芸術のようでした。
+            <cite>来店者の感想より</cite>
+          </blockquote>
+        </div>
+        <img class="story-photo" src="images/02_shop_4x3.webp" alt="高級感のある内装の、落ち着いた純喫茶の店内のイメージ画像" loading="lazy">
+      </div>
+      <div class="concept-gallery">
+        <img src="images/03_float_close_4x3.webp" alt="バニラアイスが少しずつとけていく、コーヒーフロートのアップのイメージ画像" loading="lazy">
+        <img src="images/04_icecoffee_4x3.webp" alt="グラスのアイスコーヒーのイメージ画像" loading="lazy">
+      </div>
     </div>
-  </div>
-</section>
-
-<section class="surface" aria-labelledby="list-title">
-  <div class="wrap">
-    <p class="eyebrow">PAGES</p>
-    <h2 id="list-title">制作したページ（269本）</h2>
-    <p class="lead">店名の五十音・アルファベット順ではなく、フォルダ名の順に並べています。</p>
-
-    <div class="list">
-
-      <article class="item">
-        <span class="place">知立市昭和</span>
-        <h3>0566珈琲製作所</h3>
-        <span class="slug">0566-coffee</span>
-        <p>生産地を訪ねて、まだ知られていない希少なコーヒーを探す知立の焙煎所。パナマのゲイシャやコピ・ルアック、日本のお酒の香りのハイブリッドコーヒーも。まだ見ぬ一杯さがし診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="0566-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市山王新町</span>
-        <h3>08COFFEE</h3>
-        <span class="slug">08coffee</span>
-        <p>毎朝焙煎するスペシャルティコーヒーの専門店。喫茶・自家焙煎・通販・コーヒー教室までを一貫して展開しています。豆を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="08coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">知立市池端</span>
-        <h3>あづまや珈琲店</h3>
-        <span class="slug">adumaya-coffee</span>
-        <p>30年以上珈琲を淹れてきた珈琲専門店。スペシャルティのシングルオリジンだけを、豆ごとに焙煎を変えて。朝7時から。わたしの農園さがし診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="adumaya-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区栄</span>
-        <h3>エールカフェ 栄店</h3>
-        <span class="slug">aircafe-sakae</span>
-        <p>緑に囲まれた大人の隠れ家カフェ。前菜からデザートまでそろう週替わりのランチ、緑あふれるテラス席、英国風の店内。ケーキや夜カフェも。エールカフェ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="aircafe-sakae/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>Cafe 赤居文庫</h3>
-        <span class="slug">akaibunko</span>
-        <p>本とアンティークに囲まれたブックカフェ。豆を挽いてから淹れるハンドドリップ珈琲と、テーマ別の貸本を楽しめます。本と珈琲を組み合わせる診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="akaibunko/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>茜屋珈琲店</h3>
-        <span class="slug">akaneya-coffee</span>
-        <p>秋田駅西口から徒歩約3分。カウンターとテーブル席が並ぶ、昔ながらの喫茶店です。</p>
-        <div class="go"><a class="btn btn-primary" href="akaneya-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区曾根崎</span>
-        <h3>茜屋珈琲店 大阪店</h3>
-        <span class="slug">akaneya-coffee-umeda</span>
-        <p>梅田の地下のカウンターの喫茶店。注文ごとにハンドドリップする炭火焙煎の珈琲を、名窯のカップで。毎月の限定珈琲と特製ジャムのチーズケーキ。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="akaneya-coffee-umeda/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市川元山下町</span>
-        <h3>アラジン珈琲 山王店</h3>
-        <span class="slug">aladdin-coffee</span>
-        <p>1993年創業の自家焙煎珈琲豆の店。焙煎度は7段階、豆は100gから。お店の方がペンで描く「珈琲絵日記」も届けています。好みから豆と焙煎度を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="aladdin-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市名東区香南</span>
-        <h3>一日中モーニング</h3>
-        <span class="slug">allday-morning</span>
-        <p>その名前のとおり、トーストとゆで卵のモーニングを一日中。おにぎりや卵かけごはん、具だくさんのお味噌汁、6種類のプレスサンドも。2階に座敷。モーニングえらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="allday-morning/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区曾根崎新地</span>
-        <h3>珈琲店 あまでお</h3>
-        <span class="slug">amadeo</span>
-        <p>北新地の、カウンターだけの落ち着いた喫茶店。ネルドリップで丁寧に淹れるブレンドと、ふわふわの厚切りトーストのモーニング。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="amadeo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">男鹿市船越</span>
-        <h3>アメヤ珈琲</h3>
-        <span class="slug">ameya-coffee</span>
-        <p>男鹿の自家焙煎珈琲店。スペシャルティコーヒーのみ、豆は20種類以上。「朝の雫」から「真夜中」まで名前のついたブレンドと季節限定のブレンド。ブレンド診断の試作と、診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ameya-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市下衣文町</span>
-        <h3>杏cafe</h3>
-        <span class="slug">ancafe-okazaki</span>
-        <p>田園と山林の緑に囲まれた田舎カフェ。ドリンク専門店として世界各地のコーヒーを10種類から。お食事は羽釜で炊くご飯の羽釜様、午後は手作りのケーキ。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ancafe-okazaki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（梅田・堂山町）</span>
-        <h3>アンティーク</h3>
-        <span class="slug">antique-doyama</span>
-        <p>堂山町の昔ながらの洋食喫茶。冬のホワイトシチュー、自家製のハンバーグやチキンカツ、サイフォンのコーヒー。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="antique-doyama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市東区東桜（新栄町）</span>
-        <h3>AOI CELESTIE COFFEE ROASTERY</h3>
-        <span class="slug">aoi-celestie</span>
-        <p>新栄町の駅前、ロースター併設のコーヒーショップ。青空を思わせる大屋根とテラス席で、シングルオリジンや季節のラテを。天空のコーヒータイム診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="aoi-celestie/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市百々西町</span>
-        <h3>あおい珈琲 岡崎本店</h3>
-        <span class="slug">aoi-coffee-okazaki</span>
-        <p>葵紋をモチーフにした和モダンの本格喫茶。挽きたてのオリジナルブレンド、フランスの窯で焼くパン、朝7時からのモーニング、掘りごたつの個室。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="aoi-coffee-okazaki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区難波</span>
-        <h3>アラビヤコーヒー</h3>
-        <span class="slug">arabiya-coffee</span>
-        <p>1951年創業、法善寺のそばの老舗喫茶店。自社工場で焙煎した珈琲を手作りのネルで。固めの自家製プリン、クリームソーダ。楽しみ方診断の試作とコーヒー豆診断アプリ、採用ページの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="arabiya-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市茨島</span>
-        <h3>焙煎工房 麻布珈琲</h3>
-        <span class="slug">azabu-coffee</span>
-        <p>自家焙煎の珈琲豆専門店。コロンビアのクレオパトラを軽めと深煎りに焼き分け、買った豆を記録して次の一袋を一緒に選びます。「軽め？深め？」を案内する診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="azabu-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区（吉野）</span>
-        <h3>バーンホーフ ファクトリーストア 福島本店</h3>
-        <span class="slug">bahnhof-fukushima</span>
-        <p>2003年に福島で始まった、コーヒーの焙煎所とお菓子のお店。焙きたての豆と、ドイツ・ウィーンのお菓子をお持ち帰りで。豆とお菓子の診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="bahnhof-fukushima/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区芝田（阪急三番街）</span>
-        <h3>バーンホーフ 三番街店</h3>
-        <span class="slug">bahnhof-sanbangai</span>
-        <p>梅田駅の地下にある、自家焙煎のコーヒーとドイツ・ウィーンのお菓子のお店。品種に合わせて焙煎した一杯と、パティシエ特製のケーキ。冬のシュトレンも。一杯とお菓子の診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="bahnhof-sanbangai/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">一宮市印田通</span>
-        <h3>BASE COFFEE 一宮本店</h3>
-        <span class="slug">base-coffee-ichinomiya</span>
-        <p>一宮市の小さなコーヒー豆屋から始まった自家焙煎のお店。焙煎から7日以内の新鮮な豆、3種の飲み比べ、手作りケーキとのペアリング。診断の試作と、採用ページ（試作）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="base-coffee-ichinomiya/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市千秋明徳町</span>
-        <h3>Be Mellow Cafe &amp; Roastery</h3>
-        <span class="slug">be-mellow</span>
-        <p>店の中に焙煎所があるカフェ。シナモンローストとミディアムローストを中心に焙煎したスペシャルティコーヒーと、パティシエのスイーツ。2024年4月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="be-mellow/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区松原</span>
-        <h3>コーヒーコテージ ビーンズハート</h3>
-        <span class="slug">beansheart</span>
-        <p>2004年開業、赤い家の自家焙煎コーヒー豆のお店。2026年8月から豆の焙煎と販売に専念。ホームページの「おいしい豆の選び方」をもとにした豆えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="beansheart/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区江戸堀</span>
-        <h3>COFFEE STAND blue-Line</h3>
-        <span class="slug">blue-line-edobori</span>
-        <p>江戸堀のビジネス街にある、こぢんまりとしたコーヒースタンド。豆を選べるスペシャルティコーヒーを、ていねいに一杯ずつ。豆は100gから。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="blue-line-edobori/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市大町</span>
-        <h3>カフェ&amp;ランチ Bol de riz（ボルデリ）</h3>
-        <span class="slug">bol-de-riz</span>
-        <p>赤れんが館通りのカフェ&amp;ダイニング。ドリンク付きの日替わりランチと、金曜日恒例のLINEお友達デザートプレゼント。今日のランチを選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="bol-de-riz/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市新屋船場町</span>
-        <h3>Bon Cafe</h3>
-        <span class="slug">bon-cafe</span>
-        <p>自家製の生パスタ専門店。麺を作るところが席から見え、野菜は裏の畑から。社会福祉法人一羊会の就労継続支援B型事業所が運営する、働く場でもあるお店です。2017年開業。</p>
-        <div class="go"><a class="btn btn-primary" href="bon-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市東区泉</span>
-        <h3>洋菓子・喫茶ボンボン</h3>
-        <span class="slug">bonbon</span>
-        <p>1949年創業。開店当時の雰囲気が残る昭和レトロな喫茶店で、常時30種類ほどのケーキから好きなひとつを。モーニングやパフェ、みつ豆も。きょうの一品診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="bonbon/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市泉菅野</span>
-        <h3>BOXCOFFEE 泉店</h3>
-        <span class="slug">boxcoffee-izumi</span>
-        <p>グランマート泉店内のコーヒースタンド。スペシャルティのストレート10種・オリジナルブレンド5種を量り売りで。珈琲ソフトと泉店限定のフルーツドリンク。今日の一杯診断の試作と、診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="boxcoffee-izumi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区北浜</span>
-        <h3>BROOKLYN ROASTING COMPANY 北浜</h3>
-        <span class="slug">brooklyn-roasting-kitahama</span>
-        <p>ニューヨーク・ブルックリン生まれのコーヒーの店。多彩なシングルオリジンと、冬だけのスパイシーなゴールデンラテを、川を望むテラス席で。冬の一杯えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="brooklyn-roasting-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中村区名駅南</span>
-        <h3>BUCYO COFFEE（ブチョーコーヒー）</h3>
-        <span class="slug">bucyo-coffee</span>
-        <p>1986年創業の自家焙煎珈琲の喫茶店。深煎りをネルドリップで。日替わりのスパとスープ「今日のブチョーめし」と、名物の小倉あん・きなこバタートースト。行く時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="bucyo-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区（阿波座）</span>
-        <h3>コーヒー・タバコ CABIN</h3>
-        <span class="slug">cabin-awaza</span>
-        <p>なにわ筋沿いの、レトロな雰囲気の喫茶店。入ってみると落ち着ける、気取らないお店。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cabin-awaza/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区中之島（中之島3丁目）</span>
-        <h3>Cafe AMADEUS STORY</h3>
-        <span class="slug">cafe-amadeus-story</span>
-        <p>中之島の、ヨーロッパの雰囲気のカフェ。スパイス香る季節のケーキに、ポットで出てくる紅茶、ドイツ風のランチ、抹茶のスイーツ。カフェ時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-amadeus-story/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市浪速区（日本橋）</span>
-        <h3>Cafe &amp; Bar GALLERY</h3>
-        <span class="slug">cafe-bar-gallery-nipponbashi</span>
-        <p>レンガの内装に音響機材や楽器が並ぶ、ジャズの流れるカフェ＆バー。ランチの定食とコーヒー、ときどきライブも。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-bar-gallery-nipponbashi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市南通築地</span>
-        <h3>カフェ・ブルージュ</h3>
-        <span class="slug">cafe-brugge</span>
-        <p>和・欧・イタリアン・エスニックを取り入れた創作料理のお店。ランチは火曜と木曜、夜はグランドピアノのある店内でライブ。貸切もできます。使い方を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-brugge/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">一宮市篭屋</span>
-        <h3>シェルボン</h3>
-        <span class="slug">cafe-cherbon</span>
-        <p>アーチ型の高い天井とグランドピアノのある喫茶店。月曜の朝と木曜の午後のピアノの生演奏、ドリンクに付くモーニング、注文を受けてから作るサンドイッチ。幸せのカタチ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-cherbon/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">安城市御幸本町</span>
-        <h3>Cafe Coda（カフェコーダ）</h3>
-        <span class="slug">cafe-coda</span>
-        <p>スペシャルティコーヒーを、フレンチプレス・クレバードリップ・ハンドドリップで。冬のビーフシチューランチや栗のシフォンなど、季節の限定メニューも。淹れ方えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-coda/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市挙母町</span>
-        <h3>cafe de chef（カフェ ド シェフ）</h3>
-        <span class="slug">cafe-de-chef</span>
-        <p>30年以上つづく、自家焙煎コーヒーのヨーロッパ風カフェ。夜も、妊娠中・授乳中も楽しめるデカフェ、ダブル焙煎の深煎り、3Dラテアート。わたしに合う一杯診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-de-chef/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（梅田・角田町）</span>
-        <h3>Cafe de Pavot パボ</h3>
-        <span class="slug">cafe-de-pavot-umeda</span>
-        <p>梅田のビルの地下にある、こじんまり落ち着く喫茶店。朝の一杯、日替わりランチ、フレンチトースト。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-de-pavot-umeda/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市真伝町</span>
-        <h3>cafe delipresso（カフェデリプレッソ）</h3>
-        <span class="slug">cafe-delipresso</span>
-        <p>ハンドドリップの本格コーヒーと、自家製キッシュや野菜たっぷりのデリランチ。固めのイタリアンプリンなど自家製スイーツ、手作りデリのテイクアウトも。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-delipresso/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中村区名駅（51階）</span>
-        <h3>カフェ・ド・シエル</h3>
-        <span class="slug">cafe-du-ciel</span>
-        <p>名古屋駅の上、51階の"空のカフェ"。天空を眺めながら、ケーキのワゴンやミルフィーユと紅茶、新しいカップでおかわりできるコーヒー。天空の過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-du-ciel/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市大町</span>
-        <h3>Cafe Epice</h3>
-        <span class="slug">cafe-epice</span>
-        <p>古い印刷工場をリノベーションした建物の中にあるカフェ。古材やアンティークを生かした空間で、手作りの季節のお菓子とコーヒーを楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-epice/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市戸崎町</span>
-        <h3>cafe koti</h3>
-        <span class="slug">cafe-koti</span>
-        <p>住宅街の、木のぬくもりの一軒家カフェ。週替わりのお家ごはんのランチと、絵柄を選べるかわいいラテアート、季節のドリンクも。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-koti/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>café La Doux（カフェ・ラ・ドゥ）</h3>
-        <span class="slug">cafe-la-doux</span>
-        <p>元パティシエの店主が、砂糖のかわりに天然甘味料ラカンカを使う低糖質のカフェ。ケーキも砂糖不使用です。2022年3月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-la-doux/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区菅原町</span>
-        <h3>cafe moon</h3>
-        <span class="slug">cafe-moon</span>
-        <p>蔵をリノベーションした、月がモチーフのカフェ。具だくさんの週替わりサンド、月と星の形のごはんのカレー、モーニング、クリームソーダ。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-moon/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区堂島</span>
-        <h3>CAFÉ ONthe ドーチカ</h3>
-        <span class="slug">cafe-onthe-dochika</span>
-        <p>堂島の地下街にある、静かな作業カフェ。全席電源と高速Wi-Fi、Web会議用ブース、フリードリンクと、ていねいにドリップするコーヒー。使い方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-onthe-dochika/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市外旭川</span>
-        <h3>CAFE ORSETTO</h3>
-        <span class="slug">cafe-orsetto</span>
-        <p>主菜と5品前後の副菜、ご飯とお味噌汁を組み合わせた週替わり膳が中心。平日の午後はカフェタイム、お弁当のテイクアウトもあります。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-orsetto/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市若林東町</span>
-        <h3>煎豆茶館 杣（そま）</h3>
-        <span class="slug">cafe-soma</span>
-        <p>注文を受けてから豆を挽き、サイフォンで一杯ずつ抽出するコーヒー。季節の果物のパフェ、4種類のモーニング、挽いた豆とドリップバッグの販売も。一杯えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-soma/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区錦</span>
-        <h3>cafe vincennes deux（カフェ ヴァンサンヌ ドゥ）</h3>
-        <span class="slug">cafe-vincennes-deux</span>
-        <p>栄駅のすぐそば、フランスの田舎風の落ち着いた空間のカフェ。自家焙煎のネルドリップコーヒーに約50種類のドリンク、焼きたてのHOTアップルパイ。今日のドリンクえらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-vincennes-deux/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区南堀江</span>
-        <h3>カフェ ヴェーク</h3>
-        <span class="slug">cafe-weg</span>
-        <p>注文を受けてから豆を挽き、ペーパードリップで淹れる自家焙煎の珈琲の店。期間限定の珈琲と、珈琲によく合う季節のウィーン菓子や栗のプリンも。珈琲とお菓子えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cafe-weg/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区中之島（中之島3丁目）</span>
-        <h3>カレン</h3>
-        <span class="slug">calen-nakanoshima</span>
-        <p>中之島の昔ながらの喫茶店。1号から5号まで選べるスタミナカレーに、サラダとコーヒーつきのランチ、ケーキセット。レトロな柄のお皿とカップ。ごはん診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="calen-nakanoshima/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">愛知県安城市</span>
-        <h3>旨かコーヒー カンパネラ</h3>
-        <span class="slug">campanella</span>
-        <p>安城市の自家焙煎コーヒー豆のお店。液体二酸化炭素抽出法で香りを残したデカフェ、珈琲豆チョコレート、ブレンドと定期便。豆えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="campanella/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市向山町</span>
-        <h3>昭和モダン珈琲 茶楽音。本店</h3>
-        <span class="slug">chalane-honten</span>
-        <p>数寄屋造りの和室でJAZZを聴きながら、豆をその都度挽いて一杯立てでお出しする珈琲。家康公わらび餅、厚玉子サンド、手作りのランチ。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="chalane-honten/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市茨島</span>
-        <h3>Chérish Café（チェリッシュカフェ）</h3>
-        <span class="slug">cherish-cafe</span>
-        <p>「ママたちが作った」会社が運営する親子カフェ。ねんねの赤ちゃんから過ごせるお座敷、授乳・おむつ替えスペース、週替わりのランチとキッズプレート。親子のおでかけ準備診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cherish-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">新城市作手</span>
-        <h3>ちょうじゃ屋</h3>
-        <span class="slug">chojaya-tsukude</span>
-        <p>静かな湖のほとりのお餅屋さんのカフェ。ハンドドリップの珈琲と人気のプリン、つきたてのお餅のおはぎやぜんざい。湖畔のひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="chojaya-tsukude/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区久太郎町</span>
-        <h3>珈琲館 亜羅毘加</h3>
-        <span class="slug">coffee-arabika</span>
-        <p>落ち着いた照明の、昭和レトロな喫茶店。お値段以上のモーニング、ふわふわのたまごトースト、ナポリタン。常連さんでにぎわう温かな接客のお店。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-arabika/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区大開</span>
-        <h3>珈琲館 アロー</h3>
-        <span class="slug">coffee-arrow</span>
-        <p>昔から変わらない、昭和の雰囲気の喫茶店。常連さんでにぎわう店内で、モーニングや、コーヒー付きのボリュームのあるごはんを。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-arrow/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">あま市木田</span>
-        <h3>自家焙煎コーヒー店 coffee B</h3>
-        <span class="slug">coffee-b</span>
-        <p>焙煎を追求し、試行錯誤を重ねてたどりついた味。トップスペシャルティを中心に10〜15種類、焙煎して1週間以内の豆を。求めていた一杯さがし診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-b/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区栄</span>
-        <h3>珈琲だけの店 びぎん</h3>
-        <span class="slug">coffee-biggin</span>
-        <p>1951年創業、親子三代の珈琲専門店。深煎りの珈琲だけを、すべてネルドリップで。氷の溶け水で抽出する琥珀の雫も。迷わない一杯えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-biggin/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区本田</span>
-        <h3>珈琲倶楽部おおもり</h3>
-        <span class="slug">coffee-club-oomori</span>
-        <p>ご夫婦で営む、あたたかな昔ながらの喫茶店。種類の多いモーニング、厚切りパンのホットサンド、おいしいアイスコーヒー。モーニング診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-club-oomori/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区新町</span>
-        <h3>珈琲苑</h3>
-        <span class="slug">coffee-en</span>
-        <p>新町の、こじんまりとした落ち着いた喫茶店。サラダとトーストのモーニング、評判のチーズトースト、サンドイッチのランチ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-en/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中川区広川町</span>
-        <h3>珈琲元年 中川本店</h3>
-        <span class="slug">coffee-gannen-nakagawa</span>
-        <p>コーヒー会社がつくる珈琲元年の本店。珈琲元年ブレンドをハンドドリップかフレンチプレスで、13時までのモーニングや季節のメニューも。心がほどける一杯診断と診断アプリ、採用ページの試作（recruit/）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-gannen-nakagawa/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>COFFEE HOUSE イフ</h3>
-        <span class="slug">coffee-house-if</span>
-        <p>大阪駅前第2ビル地下2階、1976年創業のレトロな喫茶店。注文ごとにサイフォンで淹れる珈琲と、極厚のバタートーストや塩ハニー、ピザトースト。トースト診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-house-if/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市名東区高社</span>
-        <h3>coffee Kajita（コーヒーカジタ）</h3>
-        <span class="slug">coffee-kajita</span>
-        <p>店主が世界の農園を訪ねてえらぶスペシャリティコーヒーと、パティシエがつくる、それに合うケーキや焼き菓子。世界の豆えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-kajita/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">西尾市緑町</span>
-        <h3>珈琲閣</h3>
-        <span class="slug">coffee-kaku</span>
-        <p>昭和レトロな純喫茶。旬の果物を重ねたミルクレープや季節のパフェ、固めプリン、鉄板のスパゲッティ。ちょっといい時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-kaku/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区栄（伏見）</span>
-        <h3>珈琲処カラス</h3>
-        <span class="slug">coffee-karasu</span>
-        <p>昭和から続く伏見の純喫茶。名物のあんトーストと、ひと晩ねかせるカラスブレンド。一服したら、堀川沿いを散歩に。カラスでひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-karasu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（大淀南）</span>
-        <h3>珈琲工房 URA</h3>
-        <span class="slug">coffee-kobo-ura</span>
-        <p>公園のそばの、自家焙煎の珈琲店。たくさんの豆をストレートで、牛すじカレー、窓から見える季節の緑。一杯えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-kobo-ura/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市浄水町</span>
-        <h3>Coffee Likes（コーヒーライクス）</h3>
-        <span class="slug">coffee-likes</span>
-        <p>自家焙煎のスペシャルティコーヒーのお店。エルサルバドル・コスタリカ・ケニアなど果物のような味わいの豆を、注文ごとにハンドドリップ。手作りのパイも。わたしの果実の一杯診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-likes/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区西天満</span>
-        <h3>珈琲専門店 MAC</h3>
-        <span class="slug">coffee-mac</span>
-        <p>昭和を感じる、カウンターだけの喫茶店。11時からのボリュームたっぷりのサービスランチ、カツカレー、ハヤシライスと、やさしい味わいの食後の珈琲。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-mac/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市東区橦木町</span>
-        <h3>珈琲 門</h3>
-        <span class="slug">coffee-mon</span>
-        <p>1957年創業の喫茶店。その時いちばん旬のシングルオリジンと3種のオリジナルブレンドを、一杯ずつハンドドリップで。門特製カレーとサンドイッチも。門の一杯えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-mon/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区九条</span>
-        <h3>コーヒーショップきき</h3>
-        <span class="slug">coffee-shop-kiki</span>
-        <p>九条の昔ながらの喫茶店。注文を受けてから豆を挽き、ホットもアイスも一杯ずつ。香ばしいアイスコーヒーとモーニング、地元の常連さんでにぎわうお店。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-shop-kiki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市保戸野すわ町（千秋モール1F）</span>
-        <h3>コーヒースタンド HaLo（ハロー）</h3>
-        <span class="slug">coffee-stand-halo</span>
-        <p>「カフェではありません」という、自家焙煎のコーヒー豆のお店。好きな豆を1杯のドリップでも味わえて、マイボトル・マイキャニスターの割引も。豆えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-stand-halo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋（天神橋1丁目）</span>
-        <h3>珈琲院 豆香</h3>
-        <span class="slug">coffee-zukou</span>
-        <p>クラシックが流れる、昭和の純喫茶。注文してから豆をひくブレンドに、氷がとけてもちょうどよいアイスコーヒー、小ぶりで上品なケーキセット。一杯診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffee-zukou/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市港区磯路</span>
-        <h3>珈琲苑・呂満</h3>
-        <span class="slug">coffeeen-roman</span>
-        <p>大きなコーヒーカップの看板が目じるしの、昔ながらの喫茶店。種類の多いモーニング、手作りのコーヒーゼリー、香り高い珈琲。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeeen-roman/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市千秋公園</span>
-        <h3>COFFEEJACK（コーヒージャック）</h3>
-        <span class="slug">coffeejack</span>
-        <p>無添加の自家製ベーグル9種類と、ALLPRESSのコーヒー。店頭のほか、県内外の取扱店や配送でも味わえます。2020年5月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeejack/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区西天満</span>
-        <h3>珈琲館 堂島ビルヂング店</h3>
-        <span class="slug">coffeekan-dojima-building</span>
-        <p>西天満の、天井の高い落ち着いたレトロな喫茶店。苦味と炭の香りの、コクのある炭火珈琲。朝はピザトースト、昼はハヤシライス。時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeekan-dojima-building/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋（天神橋3丁目）</span>
-        <h3>珈琲館 潤</h3>
-        <span class="slug">coffeekan-jun</span>
-        <p>天満駅近くのアーケード商店街の中の、昔ながらの喫茶店。ていねいなトーストとサラダの朝ごはんに、美味しい珈琲とバナナジュース。ひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeekan-jun/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区東心斎橋</span>
-        <h3>珈琲館 香豆</h3>
-        <span class="slug">coffeekan-kouzu</span>
-        <p>東心斎橋の、昭和の香りがただよう純喫茶。クリームが濃厚なシナモンコーヒーに、見た目もよい飲み物とデザート。ときどき鳴るコイン電話。純喫茶診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeekan-kouzu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区博労町</span>
-        <h3>珈琲館 大阪本店</h3>
-        <span class="slug">coffeekan-osaka-honten</span>
-        <p>博労町の、広くて静かな喫茶店。2枚食べたくなるホットケーキに、ハウスサンドやパフェまで幅広いメニュー。ひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeekan-osaka-honten/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区南船場</span>
-        <h3>珈琲舎 羅羅</h3>
-        <span class="slug">coffeesha-rara</span>
-        <p>長堀橋の交差点近くの、昭和のクラシカルな純喫茶。サイフォンで淹れる香り豊かな珈琲と、朝のレーズントースト、ハニートースト。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeesha-rara/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">北名古屋市高田</span>
-        <h3>コーヒーショップ べべ</h3>
-        <span class="slug">coffeeshop-bebe</span>
-        <p>レコードが流れる、昭和レトロな純喫茶。朝8時からのモーニング、週替わりのごはんやデミグラスオムライス、定食、なつかしいプリンアラモードも。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeeshop-bebe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市若宮町</span>
-        <h3>珈琲亭はんなり</h3>
-        <span class="slug">coffeetei-hannari</span>
-        <p>注文を受けてから豆を挽き、やわらかな天然水とサイフォンで一杯ずつ。急冷式のアイス珈琲、地元のお米のおにぎりセット、ケーキセット。ほっとひと息診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeetei-hannari/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区江戸堀</span>
-        <h3>珈琲家</h3>
-        <span class="slug">coffeeya-edobori</span>
-        <p>阿波座駅の近く、黄色い外観が目じるしの昔ながらの喫茶店。サラダと味噌汁つきのランチ、ナポリタンやトルコライス、たまごサンド。丁寧にドリップする一杯。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="coffeeya-edobori/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">碧南市向陽町</span>
-        <h3>珈味香流（コミカル）</h3>
-        <span class="slug">comikaru</span>
-        <p>炭火焙煎の豆を挽く香りの中で、ハンドドリップの珈琲を。選べるトーストのモーニング、自家製シフォンケーキ、コーヒープリン。8周年。幸せ時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="comikaru/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市高陽青柳町</span>
-        <h3>CUP of SMILE</h3>
-        <span class="slug">cup-of-smile</span>
-        <p>サンデーの専門店。揚げたてベニエのサンデー、秋田県産の桃のフロート、ハロウィンのおばけのマフィンなど、季節のかわいいスイーツ。今日のサンデーを選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="cup-of-smile/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区心斎橋筋</span>
-        <h3>バターブレンドコーヒー ダンケ</h3>
-        <span class="slug">danke-shinsaibashi</span>
-        <p>心斎橋の、バーのようなシックな老舗喫茶。バターのコクと香ばしさが広がる看板のコーヒーを、ホットでもアイスでも。一杯診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="danke-shinsaibashi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市司町</span>
-        <h3>DEAI COFFEE roasters</h3>
-        <span class="slug">deai-coffee</span>
-        <p>自家焙煎スペシャルティコーヒー豆のお店。浅煎りから極深煎りまでシングルオリジン約20種、豆ごとの味のカード、試飲、ハンドドリップレッスン。今日の一杯、豆えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="deai-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市港区春田野</span>
-        <h3>DEARS COFFEE（ディアーズコーヒー）</h3>
-        <span class="slug">dears-coffee</span>
-        <p>インテリアショップの中のスペシャルティコーヒー専門店。浅煎りから中深煎り、ブレンドまで産地の個性が楽しめる豆と、コーヒーに合わせたいバターサンド。目の前に緑地公園。一杯の個性診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="dears-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通（秋田市民市場内）</span>
-        <h3>どるず珈琲店</h3>
-        <span class="slug">doruzu</span>
-        <p>2002年開業の自家焙煎スペシャルティコーヒー専門店。店頭販売からオンライン通販まで扱っています。お店の豆をそのまま診断アプリに入れ、合言葉で店ごとの結果を出す形を試したページです。</p>
-        <div class="go"><a class="btn btn-primary" href="doruzu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区大須</span>
-        <h3>ダブルトールカフェ名古屋</h3>
-        <span class="slug">doubletall-cafe-nagoya</span>
-        <p>こだわりのコーヒーのカフェ。シングルオリジンの浅煎り、目の前で仕上げるコーヒーゼリー、毎月のシニアのコーヒー教室。好みの豆さがし診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="doubletall-cafe-nagoya/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">北名古屋市法成寺</span>
-        <h3>江口珈琲店</h3>
-        <span class="slug">eguchi-coffee</span>
-        <p>お店で焙煎するスペシャルティコーヒーと、半月ごとの限定ランチ、えらべるモーニング。気分でえらぶドリップバッグも。きょうの江口珈琲診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="eguchi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（北浜）</span>
-        <h3>エルマーズグリーンカフェ 北浜</h3>
-        <span class="slug">elmers-green-kitahama</span>
-        <p>北浜駅すぐ、ホームメイドを大切にするカフェ。定番と季節のスコーン、スコーンサンド、自家製シロップのティーソーダ。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="elmers-green-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区北浜</span>
-        <h3>EMBANKMENT Coffee</h3>
-        <span class="slug">embankment-coffee</span>
-        <p>土佐堀川沿い、1912年の長屋のカフェ。自家焙煎の浅煎りコーヒーを、産地や生産者の物語とともに。自家製ケーキと、ときどき夜営業も。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="embankment-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市牛島東</span>
-        <h3>食事と酒とコーヒー Every dog</h3>
-        <span class="slug">every-dog</span>
-        <p>秋田の飲食店で長く働いてきた店主が、2024年の元日に開いた念願の店。店名はことわざ「Every dog has its day.」から。太平川を眺めるカウンターがあります。</p>
-        <div class="go"><a class="btn btn-primary" href="every-dog/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区中之島</span>
-        <h3>GLITCH COFFEE OSAKA</h3>
-        <span class="slug">glitch-coffee-osaka</span>
-        <p>常時30種類ほどの浅煎りのシングルオリジンを、バリスタが豆の特徴を伝えながら一杯ずつ丁寧に淹れる店。シングルオリジンえらび診断とアプリの試作、採用ページ（試作）も載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="glitch-coffee-osaka/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市港区弁天</span>
-        <h3>good siphon coffee 大阪ベイタワー店</h3>
-        <span class="slug">good-siphon-coffee-baytower</span>
-        <p>弁天町駅直結のコーヒーショップ。珈琲はサイフォンで一杯ずつ、月替わりの店長おすすめプレミアムコーヒーも。朝7時からのモーニングとパニーニ。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="good-siphon-coffee-baytower/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>グランカフェ大阪</h3>
-        <span class="slug">grand-cafe-osaka</span>
-        <p>JR大阪駅のすぐ近く、天井が高く吹き抜けの開放的なカフェ。ケーキを選べるアフタヌーンティー、チョコレートパフェ、いちごのショートケーキとポットの紅茶。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="grand-cafe-osaka/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区北堀江</span>
-        <h3>GRANKNOT coffee</h3>
-        <span class="slug">granknot-coffee</span>
-        <p>2013年から北堀江で続く、コーヒーが主役のコーヒーショップ。お店で焙煎した豆をハンドドリップと深煎りのエスプレッソで。手作りの焼き菓子も。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="granknot-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区曾根崎新地</span>
-        <h3>グリーンピース</h3>
-        <span class="slug">greenpeace-kitashinchi</span>
-        <p>北新地の中心にある、昭和レトロな喫茶店。間接照明とジャズの中で、夜遅くまでウインナーコーヒーを。手土産にも人気の店頭のサンドイッチ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="greenpeace-kitashinchi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市添川</span>
-        <h3>CAFE&amp;BAR GZLAMP（ジーズランプ）</h3>
-        <span class="slug">gzlamp</span>
-        <p>11種類のスパイスを独自にブレンドしたスパイスカレーの店。車とバイク好きが集まるアメリカンビンテージ調の一軒家。2021年4月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="gzlamp/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区浮田</span>
-        <h3>HAIKU COFFEE ROASTERS</h3>
-        <span class="slug">haiku-coffee-roasters</span>
-        <p>中崎町の近く、路地裏の自家焙煎のコーヒー店。昼は浅煎りのシングルオリジン、夜営業の日はエスプレッソのコーヒーカクテル。数量限定のハワイコーヒーも。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="haiku-coffee-roasters/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">日進市岩崎町</span>
-        <h3>創珈琲</h3>
-        <span class="slug">hajime-coffee</span>
-        <p>朝小屋・昼小屋・夜小屋と時間を分けて、三つの時間と空間をひらく小屋の喫茶店。大きな窓の景色、マスターの丁寧な一杯とチーズケーキ。わたしの小屋診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="hajime-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区吉野</span>
-        <h3>HASE はーぜ</h3>
-        <span class="slug">hase-fukushima</span>
-        <p>福島区吉野の、まちの喫茶店。公開されている情報が少ないため、店名と所在地だけで作った見本です。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="hase-fukushima/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市千種区東山通</span>
-        <h3>東山珈琲館</h3>
-        <span class="slug">higashiyama-coffeekan</span>
-        <p>地下鉄の駅の出口すぐの、小さなレトロ喫茶。この道40年の店主が淹れる珈琲と、朝7時半からのモーニング、鉄板ナポリタン、ケーキセット。喫茶じかん診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="higashiyama-coffeekan/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（北新地）</span>
-        <h3>HOLLAND VILLAGE PRIVATE CAFE 大阪</h3>
-        <span class="slug">holland-village-osaka</span>
-        <p>北新地の会員制のカフェ。シェフの料理と毎月の新メニュー、オリジナルの有機抹茶、季節のライスクリスピー。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="holland-village-osaka/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市千種区本山町</span>
-        <h3>星屑珈琲</h3>
-        <span class="slug">hoshikuzu-coffee</span>
-        <p>本山駅すぐの一人客専用の珈琲店。照明をおさえた木の空間で、こだわりのコーヒーと硬めのプリン。営業日は当日にInstagramでお知らせ。ひとり時間の過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="hoshikuzu-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市連尺通</span>
-        <h3>一隆堂喫茶室</h3>
-        <span class="slug">ichiryudo-kissa</span>
-        <p>岡崎城下の喫茶室。スペシャルティコーヒーをハンドドリップで、自家製のおやつ、4階の読書室、毎月最終土曜の夜のジャズ喫茶。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ichiryudo-kissa/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市井田町</span>
-        <h3>IDAZAKA COFFEE（イダザカコーヒー）</h3>
-        <span class="slug">idazaka-coffee</span>
-        <p>フォトスタジオのとなりの小さなコーヒースタンド（旧 COFFEE STAND W.R）。ハンドドリップの一杯をテイクアウトでドライブのおともに。クロッフルや甘いドリンクも。今日のおともえらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="idazaka-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市八橋本町</span>
-        <h3>レトロカフェ異人館</h3>
-        <span class="slug">ijinkan</span>
-        <p>45年の歴史を持つ喫茶店。一杯ずつ淹れるサイフォン式コーヒーと、フレンチトーストや異人館カレーを楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="ijinkan/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市大正区三軒家東</span>
-        <h3>深煎珈琲専門店 井尻珈琲焙煎所</h3>
-        <span class="slug">ijiri-coffee</span>
-        <p>大正駅近くの深煎りの珈琲の専門店。月替わりの珈琲をネルかペーパーで一杯ずつ。灯りを落とした静かな店内と、本屋さんが選んだ本棚。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ijiri-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市西区名駅</span>
-        <h3>いこい珈琲</h3>
-        <span class="slug">ikoi-coffee</span>
-        <p>名古屋駅から歩いて行ける、古民家を改装した喫茶店。朝8時からの鉄板トーストのモーニング、看板の天使の卵ピザトースト、自家製バスクチーズケーキとマカダミアコーヒー。まったり時間の過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ikoi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">愛知県長久手市</span>
-        <h3>IMOM COFFEE ROASTERS</h3>
-        <span class="slug">imom-coffee-roasters</span>
-        <p>ドイツ製PROBATで自社焙煎した豆を、競技会入賞のバリスタがハンドドリップで。天井の高い倉庫のような店内。一杯診断と診断アプリ、採用ページの試作（recruit/）を作りました。</p>
-        <div class="go"><a class="btn btn-primary" href="imom-coffee-roasters/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市御所野</span>
-        <h3>IN HER LIFE</h3>
-        <span class="slug">in-her-life</span>
-        <p>カフェ＆ライフスタイルショップ。2015年オープン、11周年。鳥取の焙煎所直送の豆のエスプレッソ、季節のスイーツ、ランチプレートと暮らしの雑貨。今日の一杯を選ぶ診断の試作と、診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="in-her-life/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">愛知県知多郡東浦町</span>
-        <h3>石田珈琲焙煎所</h3>
-        <span class="slug">ishida-coffee</span>
-        <p>東浦町の自家焙煎のコーヒー屋さん。こだわりのテーブルとイスの店内で、テリーヌとカッサータ、毎月の夜の読書カフェ。本に合う一杯診断と診断アプリ、採用ページの試作（recruit/）を作りました。</p>
-        <div class="go"><a class="btn btn-primary" href="ishida-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市将軍野南</span>
-        <h3>Jigen Cafe</h3>
-        <span class="slug">jigen-cafe</span>
-        <p>地域の人がコーヒーを飲みながら交流できる場所。食事メニューを置かず、コーヒーに特化したシンプルな喫茶店です。</p>
-        <div class="go"><a class="btn btn-primary" href="jigen-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中川区</span>
-        <h3>JIMLAN COFFEE</h3>
-        <span class="slug">jimlan-coffee</span>
-        <p>世界の農園から集めた良質な生豆を、焙煎し、寝かせ、挽いて、丁寧に抽出。レコードのジャズが流れる小さな自家焙煎店。ゲイシャやアナエロビックも。世界の豆えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="jimlan-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区江戸堀（肥後橋）</span>
-        <h3>ジョリー・コアン</h3>
-        <span class="slug">jolie-coin-edobori</span>
-        <p>肥後橋駅のすぐ近くの、昔ながらの純喫茶。クラッシュアイスのコーヒーに、バニラアイスが少しずつとけていくコーヒーフロート。高級感のある落ち着いた店内。ひと息診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="jolie-coin-edobori/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市福受町</span>
-        <h3>ジゅんべりー Cafe</h3>
-        <span class="slug">juneberry-cafe</span>
-        <p>2008年開業、自家焙煎珈琲と自家製ケーキのお店。毎月の旬の果物のパフェやケーキ、タルト・タタン、豆ごとに焼き方を変えた自家焙煎のコーヒー。スイーツに合う一杯診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="juneberry-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（道頓堀）</span>
-        <h3>純喫茶 アメリカン</h3>
-        <span class="slug">junkissa-american</span>
-        <p>昭和21年創業、三代目が受け継ぐ道頓堀の純喫茶。螺旋階段とステンドグラスの壁、手作りのオムライスやホットケーキ。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="junkissa-american/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋</span>
-        <h3>kaico café</h3>
-        <span class="slug">kaico-cafe</span>
-        <p>かつての質屋を改装した古民家のカフェ。土蔵の喫茶スペースと中庭、ハンドドリップの珈琲と手作りのスイーツ、暮らしの道具。（2026年1月から家屋の修理のためお休み中）楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kaico-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中村区名駅</span>
-        <h3>コーヒーハウス かこ 花車本店</h3>
-        <span class="slug">kako-hanaguruma</span>
-        <p>1972年創業、昭和レトロな純喫茶。毎日焙煎する自家焙煎のコーヒーと、自家製のあんこ・生クリーム・果実のコンフィチュールをのせた名物のシャンティールージュスペシャル。朝トースト診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kako-hanaguruma/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区金山</span>
-        <h3>珈琲専門店 珈蔵 金山本店</h3>
-        <span class="slug">kakura-kanayama</span>
-        <p>シックで落ち着いた珈琲専門店。種類の多いモーニング、オムレツサンド、自家製のシフォンとプリン、100種類以上のコーヒーカップ。きょうの一皿えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kakura-kanayama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市港区入場</span>
-        <h3>珈蔵 港店</h3>
-        <span class="slug">kakura-minato</span>
-        <p>年中無休の珈琲店。玉子たっぷりのサンドイッチモーニングや、ふわふわのオムレツサンド、週末限定のフルーツサンド。ペットと過ごせるテラス席。朝ごはん診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kakura-minato/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市南通亀の町</span>
-        <h3>KAMENOCHO STORE（亀の町ストア）</h3>
-        <span class="slug">kamenocho-store</span>
-        <p>倉庫を生かした空間で、旬の野菜のデリプレートと08COFFEEのブレンドを。亀の町のエリアリノベーションから2015年に生まれたカフェダイニングです。</p>
-        <div class="go"><a class="btn btn-primary" href="kamenocho-store/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市東区東桜</span>
-        <h3>加藤珈琲店 栄店</h3>
-        <span class="slug">kato-coffee-sakae</span>
-        <p>1986年に東区東桜で開業した珈琲専門店。煎りたて・挽きたてのスペシャルティを、朝はあんこバタートーストと小さなポットで。朝のポット診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kato-coffee-sakae/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">常滑市青海町</span>
-        <h3>KEDI BASKAN（ケディバシュカン）</h3>
-        <span class="slug">kedi-baskan</span>
-        <p>天井いっぱいのドライフラワーとアンティークの灯りの、森の奥のような喫茶店。店主が焙煎したスペシャルティの豆を、贅沢な量で淹れる一杯。豆えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kedi-baskan/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市八橋本町</span>
-        <h3>喫茶キートス</h3>
-        <span class="slug">ki-tosu</span>
-        <p>おもかげ橋のすぐ横、川沿いの喫茶店。夏は「氷きいとす」としてかき氷を提供しています。</p>
-        <div class="go"><a class="btn btn-primary" href="ki-tosu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市天白区</span>
-        <h3>珈琲専門店 寄鷺館（きりょうかん）</h3>
-        <span class="slug">kiryokan</span>
-        <p>40年以上続く珈琲専門店。店の前の工房で毎日焙煎し、注文ごとに挽いてネルドリップで一杯ずつ。コーヒーは50種類以上、本のようなメニュー「珈琲百科」。今日の一杯診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kiryokan/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区（春日出北）</span>
-        <h3>きっさ 10 coffee</h3>
-        <span class="slug">kissa-10-coffee</span>
-        <p>火曜と水曜だけひらく、区役所の前の喫茶店。だし巻き卵のサンド、ハヤシライス、ハンドドリップの珈琲。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-10-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区伝法</span>
-        <h3>喫茶 6丁目</h3>
-        <span class="slug">kissa-6chome</span>
-        <p>近所の常連さんが集まる、まちの喫茶店。朝のモーニングと、ふわふわ卵のミックスサンド、卵焼きサンド。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-6chome/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区錦</span>
-        <h3>喫茶七番</h3>
-        <span class="slug">kissa-7ban</span>
-        <p>まちの会所をよみがえらせる、錦二丁目の喫茶店。朝7時半からのモーニング、名物のプリンアラモード、電源とWi-Fiのある広い店内。七番の過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-7ban/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市浪速区下寺</span>
-        <h3>喫茶我路</h3>
-        <span class="slug">kissa-garo</span>
-        <p>住宅街にたたずむ、ご夫婦で営む昭和レトロな喫茶店。ずっと変わらない味のトーストとコーヒー、ボリュームのあるサンドイッチ、ミルクセーキ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-garo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市港区弁天</span>
-        <h3>喫茶ヒロミ</h3>
-        <span class="slug">kissa-hiromi</span>
-        <p>弁天町のまちの喫茶店。挽きたての豆で淹れる香り豊かなコーヒーと、モーニングのサンドイッチやトースト。朝7時から夜まで。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-hiromi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区梅香</span>
-        <h3>喫茶 樹里</h3>
-        <span class="slug">kissa-juri</span>
-        <p>ジャズの流れる、なつかしい雰囲気の喫茶店。卵トーストのモーニング、喫茶店とは思えない本格的なランチ、こだわりの珈琲。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-juri/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区（吉野）</span>
-        <h3>喫茶このは</h3>
-        <span class="slug">kissa-konoha</span>
-        <p>手作りの日替わりランチと朝のモーニング。はじめてでも居心地のよい、あたたかい喫茶店。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-konoha/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区千代田（鶴舞）</span>
-        <h3>喫茶クロカワ</h3>
-        <span class="slug">kissa-kurokawa</span>
-        <p>1960年の建物をリノベーションした、自家焙煎コーヒーの喫茶店。テリーヌやフィナンシェなど「コーヒーのお供に」の手づくりスイーツ。一杯とおとも、組み合わせ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-kurokawa/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>キッサモクバ</h3>
-        <span class="slug">kissa-mokuba</span>
-        <p>大阪駅前第1ビル地下2階、1980年から続くレトロな喫茶店。朝9時からのモーニング、手作りのケーキ、18時からはレコードの音楽。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-mokuba/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市西区那古野（四間道）</span>
-        <h3>喫茶ニューポピー</h3>
-        <span class="slug">kissa-new-poppy</span>
-        <p>1977年からの喫茶ポピーを親子二代で受け継ぐ純喫茶。自家焙煎の珈琲と焙煎室、コーヒーライスカレーや鉄板小倉トースト。わたしの喫茶時間診断と診断アプリ、採用ページの試作（recruit/）を作りました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-new-poppy/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市唐沢町</span>
-        <h3>喫茶レストラン 丘</h3>
-        <span class="slug">kissa-oka</span>
-        <p>銀色にきらめく昭和レトロな喫茶レストラン。目玉焼きをのせたエッグカレー、オリジナルシールつきのモーニング、全国から訪れるファンの手書きシール。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-oka/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区春日出北</span>
-        <h3>喫茶オープン</h3>
-        <span class="slug">kissa-open-konohana</span>
-        <p>昭和31年創業と書かれた、御影石のレトロな外観の純喫茶。トーストとサンドイッチの2種類のモーニングで、おなかいっぱいに。モーニング診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-open-konohana/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区中崎</span>
-        <h3>喫茶レインボー</h3>
-        <span class="slug">kissa-rainbow</span>
-        <p>中崎町駅のすぐそば、赤レンガの外観が目じるしの昭和レトロな喫茶店。ボリュームのあるモーニングと、日替わりランチ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-rainbow/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区浪花町（中崎町の近く）</span>
-        <h3>自家焙煎珈琲 喫茶 路地</h3>
-        <span class="slug">kissa-roji</span>
-        <p>路地裏にひっそりとある自家焙煎の喫茶店。店主が選ぶ、飲み疲れしないスッキリ華やかな季節の銘柄に、おだんごやもなか、デカフェ。時計の音が聞こえる静かな店内。一杯えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-roji/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区京町堀</span>
-        <h3>喫茶サミヂ</h3>
-        <span class="slug">kissa-samidji</span>
-        <p>京町堀のカウンターの喫茶店。一杯ずつハンドドリップする珈琲と、目の前で作るサンドイッチ。海外からも何度もお客様が訪れます。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-samidji/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区高見</span>
-        <h3>喫茶 サファイア</h3>
-        <span class="slug">kissa-sapphire</span>
-        <p>朝早くから開いている昭和レトロな町の喫茶店。トースト、ゆで卵、サラダのモーニングを、メダカの泳ぐ中庭をながめながらお昼すぎまで。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-sapphire/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>喫茶サンシャイン</h3>
-        <span class="slug">kissa-sunshine</span>
-        <p>1973年創業の、梅田の昔ながらの純喫茶。注文を受けてから1枚ずつ焼く名物のホットケーキと、自家焙煎のブレンド。オムライスやクリームソーダも。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-sunshine/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中村区太閤通</span>
-        <h3>喫茶ツヅキ</h3>
-        <span class="slug">kissa-tsuzuki</span>
-        <p>昭和21年からの老舗喫茶。脚立に上って天井の高さからコーヒーとミルクを注ぐ、名物のカフェオーレ。抹茶コーヒーやコピルアックなどユニーク珈琲も。はじめてのツヅキ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-tsuzuki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（豊崎）</span>
-        <h3>喫茶 Y</h3>
-        <span class="slug">kissa-y-toyosaki</span>
-        <p>ボリュームたっぷりのモーニングで知られる、昭和の香りの喫茶店。卵たっぷりのベーコンエッグと大きなパン。モーニング診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-y-toyosaki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区（九条）</span>
-        <h3>喫茶 優</h3>
-        <span class="slug">kissa-yu-kujo</span>
-        <p>九条の商店街から少し入った、静かな路地の喫茶店。すっきりした店内と窓の外の緑、ミックスサンドのモーニング。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kissa-yu-kujo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区菅原町</span>
-        <h3>北浜ポート焙煎所</h3>
-        <span class="slug">kitahama-port</span>
-        <p>北浜のコーヒー豆の焙煎所。表情豊かな風味の豆だけを選び、作った人の想いが見えるような焙煎を。ラオスでのコーヒー農園づくりも。豆診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kitahama-port/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区北浜</span>
-        <h3>北浜レトロ</h3>
-        <span class="slug">kitahama-retro</span>
-        <p>明治45年に建てられたイギリス様式の洋館。1階は英国伝統菓子舗、2階は英国紅茶室。3段のケーキスタンドのアフタヌーンティー、季節の果実のタルト、えらびぬいた紅茶。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kitahama-retro/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区宗右衛門町</span>
-        <h3>喫煙珈琲&amp;BAR</h3>
-        <span class="slug">kitsuen-coffee-bar</span>
-        <p>難波から近い、川沿いのカフェバー。昼はオリジナルの珈琲、夜はお酒。暖かな照明の店内と、気さくなスタッフ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kitsuen-coffee-bar/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（天神橋）</span>
-        <h3>珈琲館 麗門</h3>
-        <span class="slug">kohikan-reimon</span>
-        <p>天神橋筋商店街の南の端にある、広くて静かな昔ながらの純喫茶。カフェ・グラッセとテリヤキサンド。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kohikan-reimon/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（瓦屋町）</span>
-        <h3>珈琲館 茶珈</h3>
-        <span class="slug">kohikan-saka</span>
-        <p>瓦屋町の、古くから続く落ち着いた純喫茶。朝のモーニングと、おいしいごはん、コーヒー。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kohikan-saka/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市大平町</span>
-        <h3>珈琲・ごはん・おやつ コジマトペ</h3>
-        <span class="slug">kojimatope</span>
-        <p>サイフォンで淹れるスペシャルティコーヒーと、手作りのモーニング・オムライス・おやつ。お湯を注ぐだけのディップスタイルコーヒーも。今日のコジマトペ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kojimatope/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">愛知郡東郷町</span>
-        <h3>こんどう珈琲</h3>
-        <span class="slug">kondo-coffee</span>
-        <p>田園の中の平屋で、こつこつ自家焙煎。4種類の定番ブレンドとストレートを、大きな窓の景色とともに。自分流の一杯えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kondo-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市明大寺町</span>
-        <h3>炭火煎珈琲 こうひい庵</h3>
-        <span class="slug">kouhiian</span>
-        <p>住宅街の片隅、緑に包まれた隠れ家の珈琲専門店。炭火で煎った豆をハンドドリップで一杯ずつ、棚に並ぶ好きなカップで。まったり一杯えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kouhiian/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市保戸野通町</span>
-        <h3>交点（こうてん）</h3>
-        <span class="slug">kouten</span>
-        <p>コーヒーや菓子とともに、本や日常の品をささやかに商う二階の喫茶店。三つの自家ブレンドを焙煎違いで扱っています。気分から一杯を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kouten/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市土崎港北</span>
-        <h3>椅子と珈琲 雲の巣（くものす）</h3>
-        <span class="slug">kumonosu</span>
-        <p>椅子張りの職人が、工房の横の倉庫を直して開いた喫茶店。店内の古い椅子は店主が修理したもので、購入もできます。2024年開店。</p>
-        <div class="go"><a class="btn btn-primary" href="kumonosu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区今橋</span>
-        <h3>蔵</h3>
-        <span class="slug">kura-imabashi</span>
-        <p>オフィス街にある、隠れ家のような喫茶店。雰囲気がよく、あたたかいおもてなし。仕事の合間にも、夜にもひと息。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kura-imabashi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市保久町</span>
-        <h3>蔵cafe 一合</h3>
-        <span class="slug">kuracafe-ichigo</span>
-        <p>天保元年創業の酒蔵がひらく、築140年の米蔵のカフェ。パティシエ仕込みのパフェ、酒粕と麹のランチ、神水で淹れるコーヒー。蔵でのひととき診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kuracafe-ichigo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">北秋田市松葉町</span>
-        <h3>黒井鳥珈琲</h3>
-        <span class="slug">kuroitori-coffee</span>
-        <p>鷹巣の自家焙煎のお店。産地ごとの豆を、ピーチ・ブルーベリー・プラムなど味の言葉と一緒に紹介。壁一面のレコードとDJブースのある店内。フレーバー診断の試作と、診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="kuroitori-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区西心斎橋</span>
-        <h3>LiLo Coffee Roasters</h3>
-        <span class="slug">lilo-coffee</span>
-        <p>2014年に心斎橋で生まれた、自家焙煎のスペシャルティコーヒーの店。数十種類の豆から、果物や花のような個性の一杯を選べます。今日の一杯えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="lilo-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区心斎橋筋</span>
-        <h3>リロ珈琲喫茶（LiLo Coffee Kissa）</h3>
-        <span class="slug">lilo-coffee-kissa</span>
-        <p>心斎橋のビルの2階にある、スペシャルティコーヒーの喫茶。季節ごとに入れ替わる豆を、バリスタが一杯ずつ。豆診断と採用ページ（試作）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="lilo-coffee-kissa/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区東心斎橋</span>
-        <h3>自家焙煎珈琲専門店LINK</h3>
-        <span class="slug">link-coffee</span>
-        <p>2003年オープンの、心斎橋の自家焙煎のコーヒー専門店。焙煎の前と後に2回ハンドピックした豆を、極浅煎りから深煎りまで。豆診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="link-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市土崎港中央</span>
-        <h3>Lino's Flower Cafe</h3>
-        <span class="slug">linos-flower-cafe</span>
-        <p>フラワーショップを併設したカフェ。観葉植物と花、大きな窓から光の入る店内で、ランチ、パスタ、デザート。今日の過ごし方を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="linos-flower-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市西区則武新町</span>
-        <h3>コーヒーと本とレコードの店 リトルトリー</h3>
-        <span class="slug">little-tree</span>
-        <p>店主が選んだ古本と中古レコードに囲まれて、自家焙煎のコーヒーを。焙煎豆の販売とwebショップ、自家製プリンや季節のケーキも。本とレコードと一杯の診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="little-tree/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市南区呼続</span>
-        <h3>街と珈琲</h3>
-        <span class="slug">machi-to-coffee</span>
-        <p>2003年の創業から、クリーンな深煎りにこだわる自家焙煎コーヒーとおやつのお店。酸味をほとんど感じない、苦いけどクリアな一杯と開放的な空間。深煎りの楽しみ方診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="machi-to-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市保戸野原の町</span>
-        <h3>マチノミナト COFFEEHOUSE</h3>
-        <span class="slug">machinominato</span>
-        <p>自家焙煎とダイレクトトレードの豆によるハンドドリップコーヒーを、昼はカフェで、夜は日本酒やクラフトビールとともに楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="machinominato/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>マヅラ</h3>
-        <span class="slug">madura-umeda</span>
-        <p>1970年、ビルの完成と同時に開店した大阪駅前の喫茶店。月のような天井と曲線のソファ、宇宙をイメージした広い店内。月替わりのチーズケーキ、サンドイッチ、クリームソーダ。楽しみ方診断の試作とコーヒー豆診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="madura-umeda/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市東通仲町</span>
-        <h3>まめまめハウス 本店</h3>
-        <span class="slug">mamemame-house</span>
-        <p>秋田駅東口・アルヴェ1Fの珈琲・紅茶・ハーブティー専門店。コーヒー豆約50種類、紅茶とハーブティーは各100種類以上。今年で34周年。量り売りの人気豆から選ぶ診断の試作と、診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mamemame-house/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市名東区八前</span>
-        <h3>試飲のできるコーヒー豆専門店 豆蔵</h3>
-        <span class="slug">mamezo</span>
-        <p>ブレンドとストレートあわせて20種類以上の自家焙煎の豆を扱う、コーヒー豆の専門店。その場で挽いて淹れる一杯を試飲してから選べます。どの豆から試飲するかを決める診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mamezo/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区千日前</span>
-        <h3>丸福珈琲店 千日前本店</h3>
-        <span class="slug">marufuku-sennichimae</span>
-        <p>昭和9年創業、変わらぬ味と香りにこだわる深煎りの珈琲。銅板で一枚ずつ焼くホットケーキ、たまごサンド、季節のフェア。アンティークの調度品が並ぶレトロな空間。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="marufuku-sennichimae/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市千種区千種</span>
-        <h3>マルヨシコーヒー</h3>
-        <span class="slug">maruyoshi-coffee</span>
-        <p>商店街の一角のビーンズショップ。深煎りを中心に産地ごとの焙煎豆、小さな喫茶スペースでアメリカーノと手作りチーズケーキ、オンラインショップも。感動の一杯えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="maruyoshi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市千種区今池南</span>
-        <h3>massimo mariani（マッシモ マリアーニ）</h3>
-        <span class="slug">massimo-mariani</span>
-        <p>今池の住宅街に佇む、大人の隠れ家のカフェ。季節のフルーツタルトや3段プレートのセットを、お昼から夜24時まで。隠れ家のお茶時間診断と、採用ページの試作（recruit/）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="massimo-mariani/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市千種区高見</span>
-        <h3>松島珈琲</h3>
-        <span class="slug">matsushima-coffee</span>
-        <p>自家焙煎のブレンドと、産地ごとのシングルオリジンのコーヒー専門店。パンやケーキを持ち込んで、合う一杯を選んでもらえます。ペアリング診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="matsushima-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区新町</span>
-        <h3>Mel Coffee Roasters</h3>
-        <span class="slug">mel-coffee-roasters</span>
-        <p>豆の品種や産地に合わせて、2台の焙煎機を使い分ける自家焙煎のスペシャルティコーヒー。「記憶に残るコーヒー」を届けるお店。一杯診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mel-coffee-roasters/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>みきょう</h3>
-        <span class="slug">mikyou</span>
-        <p>天井まで続く白壁ドームとアンティーク家具に囲まれた喫茶店。自家焙煎ネルドリップで淹れるエイジング珈琲とオリジナルスイーツを楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="mikyou/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市保戸野原の町</span>
-        <h3>珈琲とパンの店 美豆木</h3>
-        <span class="slug">mizuki-coffee</span>
-        <p>先代から受け継いだ自家焙煎コーヒーと、パン職人の技術を生かした自家製パンを一緒に楽しめる喫茶店です。</p>
-        <div class="go"><a class="btn btn-primary" href="mizuki-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市大林町</span>
-        <h3>自家焙煎珈琲 MochaMocha</h3>
-        <span class="slug">mochamocha-toyota</span>
-        <p>2005年開業の自家焙煎のコーヒー専門店。少量ずつ丁寧に焙煎したスペシャルティコーヒーを、注文ごとに一杯ずつハンドドリップ。豆の量り売りやギフトも。豆えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mochamocha-toyota/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区北堀江</span>
-        <h3>MONDIAL KAFFEE 328 NY3</h3>
-        <span class="slug">mondial-kaffee328-ny3</span>
-        <p>2014年オープンの、ニューヨークのカフェのような北堀江のカフェ。自家焙煎のブレンドで丁寧に仕上げるラテと、特製モンブランなどのケーキ。冬の限定メニューも。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mondial-kaffee328-ny3/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市手形山崎町</span>
-        <h3>ジャズカフェ モーニン</h3>
-        <span class="slug">monin</span>
-        <p>約1万枚のLPレコードを所蔵し、コーヒーやお酒を楽しみながらジャズに浸れる空間。2011年から営業を続けています。</p>
-        <div class="go"><a class="btn btn-primary" href="monin/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区北浜</span>
-        <h3>MOTO COFFEE 北浜店</h3>
-        <span class="slug">moto-coffee-kitahama</span>
-        <p>2010年オープンの、土佐堀川沿いのカフェ。川床のテラス席と川を望む窓辺の席。自家製のスイーツと、工芸作家の器。カフェオレベースやグラノーラでお家でも。過ごし方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="moto-coffee-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（北浜）</span>
-        <h3>MOUNT KITAHAMA</h3>
-        <span class="slug">mount-kitahama</span>
-        <p>土佐堀川沿いの喫茶＆BAR。シナモンの揚げパンと挽きたての珈琲、川沿いのテラス、貸切やポップアップも。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="mount-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区内平野町</span>
-        <h3>珈琲専門店 MUC 内平野店</h3>
-        <span class="slug">muc-uchihiranomachi</span>
-        <p>カウンターだけの、昭和から続く喫茶店。サイフォンで淹れる珈琲と、一斤から切り出すふわっとしたトーストのモーニング。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="muc-uchihiranomachi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通（秋田県立美術館2階）</span>
-        <h3>MuseumCafe&amp;Shop 光風</h3>
-        <span class="slug">museumcafeshop-kofu</span>
-        <p>安藤忠雄建築研究所が設計した館内で、水庭と千秋公園を眺めながら、美術館オリジナルの川連漆器の器でコーヒーとケーキを楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="museumcafeshop-kofu/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市千秋久保田町</span>
-        <h3>ナガハマコーヒー 秋田駅前店</h3>
-        <span class="slug">nagahama-coffee</span>
-        <p>秋田駅前・秋田オーパ1F。スペシャルティコーヒーとパスタランチ、手作りケーキを味わえるカフェです。</p>
-        <div class="go"><a class="btn btn-primary" href="nagahama-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>仲小路コーヒー&amp;ワイン</h3>
-        <span class="slug">nakakoji</span>
-        <p>スペシャリティコーヒーとワインを同じ席で、構えずに楽しめる店。手作りスイーツは10種類以上。2014年8月開業、2016年6月から現在の形に。</p>
-        <div class="go"><a class="btn btn-primary" href="nakakoji/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区西天満</span>
-        <h3>なかおか珈琲 中之島店</h3>
-        <span class="slug">nakaoka-coffee-nakanoshima</span>
-        <p>焙煎の香りが広がる、これぞ喫茶店という空間。卵たっぷりのモーニング、半熟卵のオムカレー、手ごねハンバーグ、ホットケーキのパフェ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="nakaoka-coffee-nakanoshima/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市河原町</span>
-        <h3>なつカフェ</h3>
-        <span class="slug">natsucafe-okazaki</span>
-        <p>アンティークの家具が並ぶ暖かい色のカフェ。秋のスイートポテトマフィンや数量限定のパフェ、月替わりのモーニング、選べるキッシュプレート。座敷もあり。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="natsucafe-okazaki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市瑞穂区駒場町（桜山）</span>
-        <h3>なつめコーヒー</h3>
-        <span class="slug">natsume-coffee</span>
-        <p>2002年に桜山で開業した自家焙煎のコーヒー店。世界各国の豆を店内で焙煎し、100gから。カフェでは一杯ずつハンドドリップ。お気に入りの一杯さがし診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="natsume-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市大町</span>
-        <h3>Nice Time Coffee</h3>
-        <span class="slug">nice-time-coffee</span>
-        <p>東京・清澄白河の店からコーヒー豆とリコッタチーズパンケーキのレシピを受け継いで開いたカフェ。仕込みに2日かかるパンケーキが看板です。2019年開業。</p>
-        <div class="go"><a class="btn btn-primary" href="nice-time-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（日本橋）</span>
-        <h3>日本橋珈琲店</h3>
-        <span class="slug">nipponbashi-coffee</span>
-        <p>日本橋駅の地下入口、階段の途中にある喫茶店。1杯ずつ豆を挽くコーヒーと、ボリュームのあるモーニング。ひと息診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="nipponbashi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市手形からみでん</span>
-        <h3>niru cafe</h3>
-        <span class="slug">niru-cafe</span>
-        <p>自家焙煎のコーヒーと、そのコーヒーに合わせて設計されたスパイスカレーの店。キッチンカー「ニルカー」での出店も続けています。2022年開業。</p>
-        <div class="go"><a class="btn btn-primary" href="niru-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区錦</span>
-        <h3>西原珈琲店 栄店</h3>
-        <span class="slug">nishihara-coffee-sakae</span>
-        <p>1987年創業の西原珈琲店の栄店。一杯ずつ豆を挽いて淹れる本格炭火焼珈琲と、名物の西原プリン、物語とともに届く今月の珈琲。わたしの一杯の物語診断と診断アプリ、採用ページの試作（recruit/）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="nishihara-coffee-sakae/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市雄和下黒瀬</span>
-        <h3>食堂カフェ ノルン</h3>
-        <span class="slug">norn</span>
-        <p>飲食店のなかった地域に、建設会社が空き家を改装して開いた食堂。肉と魚が両方つく日替わり定食が看板です。2022年4月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="norn/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋</span>
-        <h3>NOWA coffee roastery</h3>
-        <span class="slug">nowa-coffee-roastery</span>
-        <p>2019年創業、天神橋の小さなコーヒーロースター。浅煎りから深煎りまで選べて、注文ごとにハンドドリップ。大きめの手作りクッキーと季節のブレンド。楽しみ方診断の試作とコーヒー豆診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="nowa-coffee-roastery/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市寺内神屋敷</span>
-        <h3>OLIVE CAFE</h3>
-        <span class="slug">olive-cafe</span>
-        <p>空き店舗をリノベーションした落ち着いた空間で、地域に明かりを灯すサードプレイスを目指すカフェです。</p>
-        <div class="go"><a class="btn btn-primary" href="olive-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区西天満</span>
-        <h3>OMO&amp;COFFEE（&amp;liqueur）</h3>
-        <span class="slug">omo-and-coffee</span>
-        <p>2022年オープンの、石畳と砂利の庭がある和モダンなカフェバー。朝7時半からのモーニング、ハンドドリップのブレンド、手作りのスイーツ。冬の限定メニューも。過ごし方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="omo-and-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市稲熊町</span>
-        <h3>小野珈琲店</h3>
-        <span class="slug">ono-coffee</span>
-        <p>1994年から、最高品質の生豆を独自の手法で焙煎する、自家焙煎の珈琲豆のお店。好みを伝えると合う豆を紹介してもらえます。手作りのカレーとスイーツも。豆さがし診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ono-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（天神橋）</span>
-        <h3>CAFE大阪茶会</h3>
-        <span class="slug">osaka-chakai</span>
-        <p>天神橋筋商店街の、日本のお茶と焼き物のカフェ。挽きたての緑茶やほうじ茶ラテを、棚から選ぶ作家の器で。お茶と器の診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="osaka-chakai/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市港区（磯路）</span>
-        <h3>大阪グレートコーヒー</h3>
-        <span class="slug">osaka-great-coffee</span>
-        <p>地元の方の憩いの場として親しまれる、港区磯路の町の喫茶店。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="osaka-great-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">津島市東柳原町</span>
-        <h3>OVERCOFFEE（津島）</h3>
-        <span class="slug">overcoffee-tsushima</span>
-        <p>津島市でスペシャルティコーヒーを楽しめるカフェ。ブレンド・シングルオリジン・カフェインレスと豆がたくさん、抽出方法もえらべて、毎週入荷するクラフトビールも。今日の一杯えらび診断と診断アプリ、採用ページの試作（recruit/）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="overcoffee-tsushima/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区京町堀</span>
-        <h3>Peak Roast Coffee</h3>
-        <span class="slug">peak-roast-coffee</span>
-        <p>店内に焙煎機がある、京町堀の自家焙煎のコーヒー店。桃や無花果など季節のフルーツを使ったサンドやスイーツと、ボリュームのあるトースト。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="peak-roast-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区瓦町</span>
-        <h3>プティベール</h3>
-        <span class="slug">petit-verre</span>
-        <p>本町のオフィス街にある珈琲・紅茶専門店。ヨーロッパ調のおしゃれな外観と内装、選べるブレンドコーヒー、朝のモーニング、カレーチーズトースト。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="petit-verre/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田（大阪駅前）</span>
-        <h3>パイルドライバー</h3>
-        <span class="slug">pile-driver-umeda</span>
-        <p>大阪駅前の、昼はジャズ喫茶、夜はバーになる小さなお店。楽器のある店内と、ていねいに淹れたコーヒー。過ごし方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="pile-driver-umeda/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市矢作町</span>
-        <h3>ぽいんと</h3>
-        <span class="slug">point-kissa</span>
-        <p>喫茶店ブームのころから30年以上つづく、昔ながらの喫茶店。ボックス席のある28席の店内で、モーニング、懐かしのナポリタンやカレー、コーヒー券。はじめての、ぽいんと診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="point-kissa/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市西区那古野</span>
-        <h3>PORT COFFEE（ポートコーヒー）</h3>
-        <span class="slug">port-coffee</span>
-        <p>ビルの2階のコーヒースタンド。2つのスケールで量りながらていねいに淹れるスペシャルティコーヒーと、なめらかなプリン、季節のラテ。今日のいいコーヒー診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="port-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市名東区一社</span>
-        <h3>presto coffee（プレストコーヒー）</h3>
-        <span class="slug">presto-coffee</span>
-        <p>2010年からのエスプレッソ専門のカフェ。注文ごとに豆を挽き、抽出からミルクのスチームまでカウンターの目の前で。はじめてのエスプレッソ診断と、採用ページの試作（recruit/）を作りました。</p>
-        <div class="go"><a class="btn btn-primary" href="presto-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区丸の内</span>
-        <h3>Q.O.L. COFFEE</h3>
-        <span class="slug">qol-coffee</span>
-        <p>自家焙煎のロースタリー・カフェ＆ギャラリー。2026年、エチオピアのコーヒー豆の焙煎技術を競う大会で優勝。豆診断と診断アプリの試作に加え、採用ページの試作（recruit/）も作りました。</p>
-        <div class="go"><a class="btn btn-primary" href="qol-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区丸の内</span>
-        <h3>珈琲専門店 蘭</h3>
-        <span class="slug">ran-coffee-marunouchi</span>
-        <p>1974年創業、丸の内の珈琲専門店。サイフォンで一つひとつ淹れるコーヒーと、開店当時から変わらない人気のセット「蘭スペシャル」、朝のモーニング。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="ran-coffee-marunouchi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区（靱本町）</span>
-        <h3>refill コーヒースタンド</h3>
-        <span class="slug">refill-coffee-stand</span>
-        <p>靱公園のすぐ近くの、小さなコーヒースタンド。一杯ずつのハンドドリップを番号の表から選んで、公園の緑の中で。一杯えらび診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="refill-coffee-stand/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋（天神橋八丁目）</span>
-        <h3>リラックス</h3>
-        <span class="slug">relax-tenpachi</span>
-        <p>天神橋八丁目の、早朝からひらく老舗の喫茶店。ていねいな焼きサンドやサンドイッチ、サラダ、大きなゆで卵のモーニング。モーニング診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="relax-tenpachi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市大西町（乙川のほとり）</span>
-        <h3>River brew coffee</h3>
-        <span class="slug">river-brew-coffee</span>
-        <p>乙川を一望できるガラス張りのカフェ。店内焙煎のコーヒーと、旬の素材で毎日つくる手づくりのおやつ。コーヒーとおやつ、組み合わせ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="river-brew-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区平野町（北浜）</span>
-        <h3>珈琲専門店 リヴォリ</h3>
-        <span class="slug">rivoli</span>
-        <p>1982年創業の、昭和レトロな珈琲専門店。店内の焙煎機で焙煎し、注文後に挽いて一杯ずつ。朝7時から、週替わりのランチやかためのプリンも。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rivoli/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天満</span>
-        <h3>R・J CAFE</h3>
-        <span class="slug">rj-cafe</span>
-        <p>天満橋から歩いて5分、南天満公園沿いのカフェ。ジャズが流れる店内で自家焙煎のエスプレッソ、食べられるカップのエスプレッソ、大人のラテアート教室。愛犬と一緒に。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rj-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市茅原沢町</span>
-        <h3>ROCKY CAFE（ロッキーカフェ）</h3>
-        <span class="slug">rocky-cafe</span>
-        <p>緑豊かな自然の中で、旧車・名車を眺めながら過ごせるカフェ。Rockyハッピーコーヒーや、ハイオク満タンメロンソーダ、手づくりのケーキ。今日のひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rocky-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市瑞穂区瑞穂通</span>
-        <h3>自家焙煎珈琲 六古窯 瑞穂店</h3>
-        <span class="slug">rokkoyo-mizuho</span>
-        <p>注文を受けてから淹れる自家焙煎の一杯を、陶芸家の和陶器のカップで。ドリンク代だけで付く12時までのモーニングと、手作りのケーキ。過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rokkoyo-mizuho/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（心斎橋）</span>
-        <h3>麓鳴舘</h3>
-        <span class="slug">rokumeikan-shinsaibashi</span>
-        <p>心斎橋の喧騒をはなれて、レコードの流れる純喫茶。野菜がごろごろ入った手作りカレーと、ほっとする珈琲。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rokumeikan-shinsaibashi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市北区芳野（尼ヶ坂）</span>
-        <h3>六識珈琲店</h3>
-        <span class="slug">rokushiki-coffee</span>
-        <p>尼ヶ坂駅すぐの小さな喫茶店。スペシャルティコーヒーを一杯ずつサイフォンで、サイフォンごと約1.5杯分。お茶もサイフォンで、日替わりの手づくりスイーツ。サイフォンの一杯診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="rokushiki-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">一宮市住吉</span>
-        <h3>茶房迎賓館 住吉店</h3>
-        <span class="slug">sabou-geihinkan-sumiyoshi</span>
-        <p>ドリンクを頼むと、トーストやフレンチトースト、サラダ、スープが食べ放題のモーニングが名物。生クリームのもくもくドリンク、広い店内とソファー席。朝ごはん診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sabou-geihinkan-sumiyoshi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市此花区西九条</span>
-        <h3>サチ</h3>
-        <span class="slug">sachi</span>
-        <p>西九条の、地域に根ざした町の喫茶店。ホットでもアイスでも選べるモーニングのコーヒーと軽食、新聞の置かれた落ち着いた店内。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sachi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市東区筒井</span>
-        <h3>saitacafe（サイタカフェ）</h3>
-        <span class="slug">saitacafe</span>
-        <p>クラシックが流れる落ち着いた喫茶店。定番と季節のブレンド、自家製小倉あんトーストのモーニング、温かいスコーン、和栗のロールケーキ。ひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="saitacafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市井田南町</span>
-        <h3>咲ら珈琲</h3>
-        <span class="slug">sakura-coffee-okazaki</span>
-        <p>朝8時から夜24時まで、年中無休の大きなカフェ。6種類のモーニング、よくばりワンプレートや鉄板ナポリタンの洋食、季節のパフェ。今日の一皿診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sakura-coffee-okazaki/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区天神橋</span>
-        <h3>三丁目の珈琲店</h3>
-        <span class="slug">sanchome-no-coffee</span>
-        <p>南森町駅のすぐ近く、朝早くから開くまちの喫茶店。種類の多いモーニングとパンのメニュー、コクのあるブレンド珈琲。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sanchome-no-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区池田町</span>
-        <h3>サンワコーヒーワークス 天満本店</h3>
-        <span class="slug">sanwa-coffee-works</span>
-        <p>1959年、天満の喫茶店から続くコーヒーショップの本店兼ロースタリー。週替わりのエスプレッソのカフェラテ、季節のブレンドとスイーツ。楽しみ方診断の試作とコーヒー豆診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sanwa-coffee-works/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区北浜</span>
-        <h3>SCHOOL BUS COFFEE STOP 北浜</h3>
-        <span class="slug">schoolbus-kitahama</span>
-        <p>「毎日をアメリカのライフスタイルへ」がテーマのコーヒースタンド。焙煎からこだわったブレンドのフラットホワイトやハンドドリップと、季節のアップルパイ。楽しみ方診断の試作とコーヒー豆診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="schoolbus-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区（海老江・野田阪神）</span>
-        <h3>SEATTLE'S BEST（野田阪神）</h3>
-        <span class="slug">seattles-best-nodahanshin</span>
-        <p>ショッピングモールの2階にある、明るく落ち着いたコーヒーショップ。ラテや季節のドリンク、ホットサンド。ひと休み診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="seattles-best-nodahanshin/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区（西天満）</span>
-        <h3>霽月珈琲</h3>
-        <span class="slug">seigetsu-coffee</span>
-        <p>西天満のビルの2階にある、シックな大人の珈琲店。深煎りの珈琲を、お店自慢のカップで。ひと息診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="seigetsu-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市下北手</span>
-        <h3>Shalm café（シャルムカフェ）</h3>
-        <span class="slug">shalm-cafe</span>
-        <p>週替わりの食事と季節で入れ替わる自家製デザート。音楽会やワークショップなど、食事以外の入り口がいくつもある店。2021年1月開業。</p>
-        <div class="go"><a class="btn btn-primary" href="shalm-cafe/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区平野町（北浜）</span>
-        <h3>新北浜</h3>
-        <span class="slug">shin-kitahama</span>
-        <p>ヨーロッパのカフェのような内装の、レトロで静かな喫茶店。ツナサンドのモーニング、あんバタートースト、ベーコンレタスサンドのランチ。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="shin-kitahama/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区西心斎橋</span>
-        <h3>心斎橋焙煎所</h3>
-        <span class="slug">shinsaibashi-baisensho</span>
-        <p>心斎橋を拠点に、スペシャルティコーヒーの焙煎と販売をするお店。浅煎りから深煎りまでの個性豊かな豆とオリジナルブレンド、2階のカフェ。豆診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="shinsaibashi-baisensho/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区野田</span>
-        <h3>SHUPLACE COFFEE</h3>
-        <span class="slug">shuplace-coffee</span>
-        <p>2008年創業の、大阪・福島の自家焙煎スペシャルティコーヒー。焙煎したての豆と本格的なエスプレッソ。おうちカフェの教室から焙煎・開業の専門レッスンまで。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="shuplace-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">瀬戸市曽野町</span>
-        <h3>曽野珈琲店</h3>
-        <span class="slug">sono-coffee</span>
-        <p>大正のはじめに建てられた、築100年以上の古民家カフェ。囲炉裏の席や床の間の窓の景色、受けつがれた古い器。古民家のくつろぎ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sono-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区大手通</span>
-        <h3>SÖT COFFEE ROASTER 大阪天満橋</h3>
-        <span class="slug">sot-coffee-tenmabashi</span>
-        <p>北欧スタイルの明るい焙煎で、豆の果物らしい甘さを引き出すスペシャルティコーヒーの店。ガラス張りの開放的な店内で、1階と2階の席でゆったりと。「余白の一杯」えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sot-coffee-tenmabashi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">長久手市茨ケ廻間</span>
-        <h3>冬青珈琲店（SOYOGO COFFEE）</h3>
-        <span class="slug">soyogo-coffee</span>
-        <p>長久手の公園のそばにあるスペシャルティコーヒーのロースター。季節のブレンドや限定の豆、自家栽培のお米のおにぎりと自家養蜂のはちみつソフト。わたしの一杯えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="soyogo-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田（大阪駅前第3ビル）</span>
-        <h3>珈琲店 スパニョラ</h3>
-        <span class="slug">spanola</span>
-        <p>大阪駅前第3ビル地下2階の、昔ながらの珈琲店。名物のモンブラントーストと厚切りトーストのモーニング、クラシックの流れる店内。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="spanola/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市西町</span>
-        <h3>STREET COFFEE&amp;BOOKS</h3>
-        <span class="slug">street-coffee-books</span>
-        <p>街角のちいさなコーヒー屋さん。朝7時からのドリップコーヒーと、店主がえらんだ本の棚。豊田の街に3つのお店。ちょっとハッピー診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="street-coffee-books/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市保戸野通町</span>
-        <h3>自家焙煎 杉本珈琲店</h3>
-        <span class="slug">sugimoto-coffee</span>
-        <p>通町商店街の自家焙煎コーヒー専門店。一押しの「千秋ブレンド」の紹介と、豆診断サービスの提案を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="sugimoto-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市港区港栄</span>
-        <h3>SUNS coffeestand（サンズコーヒースタンド）</h3>
-        <span class="slug">suns-coffeestand</span>
-        <p>港区のコーヒースタンド。いつもそろう深煎り・中煎りのブレンドと、エチオピアなどのシングルオリジン。予約で焙煎したての豆も。わたしの豆えらび診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="suns-coffeestand/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市南区桜台</span>
-        <h3>喫茶スーズ焙煎所</h3>
-        <span class="slug">suus-coffee</span>
-        <p>ひとつひとつ手作りで焙煎したコーヒー豆の販売と、ゆっくりくつろげる喫茶コーナー。オンラインショップやレンタルギャラリーも。豆えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="suus-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市北区稚児宮通</span>
-        <h3>高倉町珈琲 名古屋北店</h3>
-        <span class="slug">takakuramachi-nagoyakita</span>
-        <p>注文ごとに豆を挽く珈琲と、一枚一枚焼き上げるリコッタパンケーキ。ソファでくつろげる大人の空間。過ごし方診断の試作と、採用ページ（試作）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="takakuramachi-nagoyakita/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市西区江戸堀</span>
-        <h3>タカムラワイン＆コーヒーロースターズ</h3>
-        <span class="slug">takamura-wine-coffee</span>
-        <p>倉庫のような広い空間に、世界中のワインと自家焙煎のスペシャルティコーヒーが並ぶお店。2階のカフェで、豆を選んで味わう一杯を。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="takamura-wine-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市東淀川区東中島</span>
-        <h3>たかうち珈琲店</h3>
-        <span class="slug">takauchi-coffee</span>
-        <p>新大阪駅から歩いて行ける、レトロで静かな喫茶店。本日のコーヒーやブレンド、朝のバタートースト、焼きたてのピザ。昔ながらのていねいな接客。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="takauchi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">西尾市吉良町</span>
-        <h3>和カフェ たらそ</h3>
-        <span class="slug">taraso</span>
-        <p>三河湾を望むテラス席で、沈む夕日と温かい一杯を。朝食、たらそのカレーライス、かぼちゃのパンプリン、夜のライブ。過ごし方診断の試作と、採用ページ（試作）を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="taraso/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田（阪神梅田本店）</span>
-        <h3>TASHIRO COFFEE ROASTERS 阪神梅田店</h3>
-        <span class="slug">tashiro-coffee-hanshin</span>
-        <p>1933年創業のコーヒーの会社が届ける、スペシャルティコーヒーのお店。焙煎したての豆と冬のギフト、注文ごとに淹れるハンドドリップ。豆とギフトえらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="tashiro-coffee-hanshin/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市緑区万場山</span>
-        <h3>たと珈琲</h3>
-        <span class="slug">tato-coffee</span>
-        <p>ハンドドリップの珈琲店。ブレンドとストレートから選べる豆を2杯分のポットで、アインシュペンナーなどのアレンジ、お得なコーヒーチケット。きょうの一杯えらび診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="tato-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>ティールーム陶</h3>
-        <span class="slug">tearoom-toh</span>
-        <p>食器のさかいだの2階にある喫茶室。器のお店の食器でコーヒーを飲み、土鍋で炊いた玄米のランチを。金継ぎの日もあります。</p>
-        <div class="go"><a class="btn btn-primary" href="tearoom-toh/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市松本町（松應寺横丁）</span>
-        <h3>TERAKADO COFFEE（テラカドコーヒー）</h3>
-        <span class="slug">terakado-coffee</span>
-        <p>お寺の角のコーヒースタンド。4か国の豆を独自配合したテラカドブレンドを浅煎り・中深煎り・深煎りで。いろいろなラテと、もちもちのクレープ。わたしの焙煎えらび診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="terakado-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市天王寺区大道</span>
-        <h3>The Coffee Market 焙煎・ケーキ工房</h3>
-        <span class="slug">the-coffee-market</span>
-        <p>焙煎工房とケーキ工房のある、大人のためのカフェ。自家焙煎のスペシャルティコーヒーと、専属パティシエのケーキ、朝のモーニング。楽しみ方診断の試作とコーヒー豆診断アプリ、採用ページの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="the-coffee-market/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市東通</span>
-        <h3>cafe とまとの店</h3>
-        <span class="slug">tomato-no-mise</span>
-        <p>母娘で営む家庭的なカフェ。トマトを使った看板のとまとギョーザ、季節の野菜のプレートランチ、畳のお座敷。麹のワークショップも紹介しています。今日のランチを選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="tomato-no-mise/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市福島区野田</span>
-        <h3>とれぽ珈琲</h3>
-        <span class="slug">torepo-coffee</span>
-        <p>緑の見える古民家カフェ。一杯ずつ淹れるハンドドリップと、プリンやバスクチーズケーキなど手作りのおやつ。2階にはロフト席も。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="torepo-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市天白区原</span>
-        <h3>とよのcoffee</h3>
-        <span class="slug">toyono-coffee</span>
-        <p>coffee、curry、自家製パンの喫茶店。知多のブランド豚の自家製ロースハムと3種チーズのクロックムッシュ、本格スパイスカレー。今日の一皿診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="toyono-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区（瓦町・堺筋本町）</span>
-        <h3>TRIBECCA CAFE（瓦町）</h3>
-        <span class="slug">tribecca-cafe-kawaramachi</span>
-        <p>堺筋本町駅すぐの、明るいスイーツカフェ。かための焼きプリンと季節のプレート、9色から選べる推し色のリボン。楽しみ方診断を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="tribecca-cafe-kawaramachi/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区栄</span>
-        <h3>Twilight coffee sakae</h3>
-        <span class="slug">twilight-coffee-sakae</span>
-        <p>栄のビルの一角、薄暗いバーのような隠れ家の夜カフェ。竹炭のブラックラテ、固めのクラシックプリン、秋は栗のチーズケーキとマロンエスプレッソラテ。今夜の一杯とデザート診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="twilight-coffee-sakae/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市稲熊町</span>
-        <h3>uchi coffee</h3>
-        <span class="slug">uchi-coffee</span>
-        <p>ステンドグラスと英国アンティーク家具の自家焙煎珈琲店。浅煎りから深煎りまで、好みをきいてえらぶ豆と、自家製の固めプリン。好み豆診断と診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="uchi-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">蒲郡市旭町</span>
-        <h3>内田珈琲店</h3>
-        <span class="slug">uchida-coffee</span>
-        <p>2011年から、拘りの炭火焙煎の珈琲と、季節の果物を使ったオリジナルのケーキ。たまごたっぷりのサンドウィッチ、自家製の天然酵母パン、豆の販売も。炭火焙煎えらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="uchida-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区梅田</span>
-        <h3>UMEDA COFFEE IN（梅田コーヒー院）</h3>
-        <span class="slug">umeda-coffee-in</span>
-        <p>サイフォンで淹れるオリジナルブレンドと、フレンチトーストのモーニング、カレー、ほろ苦いカラメルの自家製カスタードプリンが楽しめる、梅田の昔ながらの喫茶店。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="umeda-coffee-in/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区角田町</span>
-        <h3>梅田珈琲館YC</h3>
-        <span class="slug">umeda-coffeekan-yc</span>
-        <p>昭和43年開店、梅田の純喫茶。朝7時から夜まで年中無休。モーニング、季節限定のサンドイッチ、しっかり固めの手作りプリン。楽しみ方診断の試作とコーヒー豆診断アプリを載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="umeda-coffeekan-yc/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市阿倍野区阪南町</span>
-        <h3>うさぎとぼく</h3>
-        <span class="slug">usaboku</span>
-        <p>昭和町の築90年以上の長屋を改装したカフェ。ご注文後に焙煎する豆と、季節のラテアート、地域の福祉施設と作るおやつ。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="usaboku/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市中通</span>
-        <h3>VISTA COFFEE ROASTERS</h3>
-        <span class="slug">vista-coffee</span>
-        <p>秋田駅前のスペシャルティコーヒー専門店。香りと3Dイメージで選ぶ体験と、欠点豆を一粒ずつ取り除く焙煎が特徴です。味わいの好みから豆を選ぶ診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="vista-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">秋田市旭南</span>
-        <h3>喫茶WAI</h3>
-        <span class="slug">wai</span>
-        <p>築40年のアパートの車庫を設計事務所が改装し、そのまま運営している喫茶店。旭川沿いの景色と、スパイスの効いたカレー、季節で変わる一杯が楽しめます。</p>
-        <div class="go"><a class="btn btn-primary" href="wai/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市美合町</span>
-        <h3>若葉珈琲 美合店</h3>
-        <span class="slug">wakaba-coffee-miai</span>
-        <p>国道1号沿いの、広くてモダンなカフェ。オリジナルの若葉ブレンドと季節限定のコーヒー、朝のモーニング、鉄板ナポリタン、バゲットのフレンチトースト。くつろぎ時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="wakaba-coffee-miai/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区大須</span>
-        <h3>westside珈琲</h3>
-        <span class="slug">westside-coffee</span>
-        <p>大須の、朝8時から開いている喫茶店。9杯分のお得なコーヒーカード、銘柄を変えてもOKの200円引きおかわり、日替わりのスペシャルティ。今日の一杯診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="westside-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市戸崎町</span>
-        <h3>what's!? coffee fushiiro</h3>
-        <span class="slug">whatscoffee-fushiiro</span>
-        <p>岡崎市のスペシャルティコーヒーのロースター。浅煎りを中心にした自家焙煎の豆をハンドドリップで。季節のトースト、焼き菓子、珈琲教室、写真を撮りたくなる2階席。浅煎りえらび診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="whatscoffee-fushiiro/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市北区曾根崎</span>
-        <h3>whitebird coffee stand</h3>
-        <span class="slug">whitebird-coffee-stand</span>
-        <p>2014年オープンの、東梅田のハンドドリップコーヒー専門店。名物のクラシックプリンと季節の自家製デザート。夜はコーヒーのカクテルも。楽しみ方診断とアプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="whitebird-coffee-stand/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市中区松原</span>
-        <h3>yama coffee</h3>
-        <span class="slug">yama-coffee</span>
-        <p>観葉植物に囲まれたカフェ。パンダがのった季節のおやつとパンダのラテ、好みを聞いて仕上げるオーダーメイドブレンド。パンダとひと休み診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="yama-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">豊田市矢並町</span>
-        <h3>山cafe</h3>
-        <span class="slug">yamacafe-toyota</span>
-        <p>たまごたっぷりの石窯オムライスに、石窯ごはん、もんじゃ、麺まで。季節のパフェと、手描きのメニュー、遊び心のある店内。石窯メニュー診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="yamacafe-toyota/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">岡崎市滝町</span>
-        <h3>茶店 やま乃</h3>
-        <span class="slug">yamano</span>
-        <p>山辺の川沿い、緑の中の茶店。金・土・日の週末だけの営業で、モーニング、定食のランチ、自家製のぜんざいやチーズケーキ。週末のやま乃時間診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="yamano/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市浪速区幸町</span>
-        <h3>夜喫茶といろ</h3>
-        <span class="slug">yorukissa-toiro</span>
-        <p>桜川駅からすぐの、夜おそくまで開いている夜の喫茶店。小鉢のついた定食、季節の手作りケーキ、ラテアートのカフェラテ。夜の過ごし方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="yorukissa-toiro/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">名古屋市瑞穂区（桜山）</span>
-        <h3>吉岡コーヒー</h3>
-        <span class="slug">yoshioka-coffee</span>
-        <p>2007年からの自家焙煎のお店。毎年訪ねるネパールの村の豆、直火の焙煎機で毎日焙煎、味のバランス表から選べる10種類以上の豆。わたしの豆さがし診断と、診断アプリの試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="yoshioka-coffee/">ページを見る</a></div>
-      </article>
-
-      <article class="item">
-        <span class="place">大阪市中央区本町</span>
-        <h3>ゼー六 本町店</h3>
-        <span class="slug">zeroku-honmachi</span>
-        <p>大正2年に本町で生まれたお店。薄い皮にあっさりとしたアイスをはさんだ、昔ながらのアイスもなか。レトロな店内でコーヒーと一緒に。楽しみ方診断の試作を載せました。</p>
-        <div class="go"><a class="btn btn-primary" href="zeroku-honmachi/">ページを見る</a></div>
-      </article>
-
+  </section>
+
+  <!-- 強み -->
+  <section id="strengths" class="section-alt" aria-labelledby="strengths-heading">
+    <div class="container">
+      <p class="eyebrow">公開されている情報から見える、この店舗の強み</p>
+      <h2 id="strengths-heading">お店の強み</h2>
+      <p class="lead-text">他店との比較ではなく、来店者の感想で確認できる特徴だけを根拠に整理しています。</p>
+      <div class="card-grid cols-3">
+        <div class="card">
+          <img class="card-photo" src="images/02_shop_4x3.webp" alt="店内のイメージ画像" loading="lazy">
+          <span class="num">STRENGTH 01</span>
+          <h3>芸術のようなコーヒーフロート</h3>
+          <p>やわらかめのバニラアイスが、<strong>少しずつとけていく</strong>。</p>
+          <p class="value">お客様にとっての価値：見た目も味わいも楽しめる一杯。</p>
+        </div>
+        <div class="card">
+          <img class="card-photo" src="images/03_float_close_4x3.webp" alt="コーヒーフロートのイメージ画像" loading="lazy">
+          <span class="num">STRENGTH 02</span>
+          <h3>高級感のある、落ち着いた店内</h3>
+          <p>昔ながらの純喫茶に、<strong>落ち着いた空気</strong>。</p>
+          <p class="value">お客様にとっての価値：ゆっくり、くつろげる。</p>
+        </div>
+        <div class="card">
+          <img class="card-photo" src="images/04_icecoffee_4x3.webp" alt="アイスコーヒーのイメージ画像" loading="lazy">
+          <span class="num">STRENGTH 03</span>
+          <h3>肥後橋駅のすぐ近く</h3>
+          <p>駅からすぐの、<strong>気さくで和むお店</strong>。</p>
+          <p class="value">お客様にとっての価値：お仕事の合間にも、気軽に寄れる。</p>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section aria-labelledby="app-title">
-  <div class="wrap">
-    <p class="eyebrow">APP</p>
-    <h2 id="app-title">コーヒー豆診断アプリ（試作）</h2>
-    <p class="lead">苦味・酸味・香り・飲み口の答えから、そのお店の豆の中で合いそうなものをお伝えする仕組みです。お店ごとに豆・合言葉・リンク先を差し替えられます。</p>
+  <!-- コーヒーフロート -->
+  <section id="morning" class="highlight" aria-labelledby="morning-heading">
+    <div class="container">
+      <div class="highlight-grid">
+        <div>
+          <p class="eyebrow">COFFEE FLOAT</p>
+          <h2 id="morning-heading">とけていくアイスを、<br>ながめる一杯</h2>
+          <p style="color:#ece6df;">
+            来店者の感想で、確認できることです。
+          </p>
+          <ul class="highlight-list">
+            <li><b>クラッシュアイスのコーヒー</b>クラッシュアイスの入った、キリッと冷えたコーヒー。</li>
+            <li><b>やわらかめのバニラアイス</b>上にのせたバニラアイスが、少しずつとけていく様子も美しい、と書かれています。</li>
+            <li><b>アイスコーヒーも</b>アイスコーヒーも、美味しくいただけたと書かれています。</li>
+          </ul>
+        </div>
+        <img class="highlight-visual" src="images/03_float_close_4x3.webp" alt="コーヒーフロートのイメージ画像" loading="lazy">
+      </div>
+      <p class="lead-text source-note" style="color:#d6cfc5;">
+        ※ この節は、来店者の感想によります。メニューと価格は変わることがあるため、価格は載せていません。最新の内容は、お店でご確認ください。
+      </p>
+    </div>
+  </section>
 
-    <div class="app-box">
-      <ul>
-        <li>お名前・連絡先を入力する欄はありません。どなたが診断したかは分かりません</li>
-        <li>集計のため、「診断が1回行われたこと」「1位になった豆」だけをお店ごとに記録しています</li>
-        <li>イラストを選ぶ診断では、集めた図鑑とレベルがご自身のブラウザに残ります（他の方やお店からは見えません）</li>
-        <li>すぐ豆を探す診断と、イラストを選びながら味の違いを知る診断の2種類があります</li>
-        <li>お店を指定しない場合は、見本用の豆で動きます</li>
+  <!-- 試作（診断） -->
+  <section id="proposal-quiz" class="proposal-section" aria-labelledby="quiz-heading">
+    <div class="container">
+      <span class="proposal-tag">INTERACTIVE PROTOTYPE｜動く新サービス試作</span>
+      <h2 id="quiz-heading">わたしの、ジョリー・コアンのひと息診断（試作）</h2>
+      <p class="lead-text">
+        とけていくアイスのコーヒーフロート、落ち着いた純喫茶。
+        いくつかの質問に答えると、きょうのあなたに合うひと息を案内する診断を試作しました。
+        これは店舗運営者向けの新サービス提案・導入アイデアであり、現在提供中のサービスではありません。
+      </p>
+
+      <div class="proposal-note">
+        この診断結果は、公開されている情報をもとにした、おおまかな分け方です。
+        特定のメニューの提供を保証するものではありません。導入する場合は、お店のメニューに合わせて作り直します。
+      </div>
+
+      <div class="quiz-app" id="quizApp">
+        <div id="quizIntro" class="quiz-intro">
+          <h3>対象：はじめて訪ねる方／店舗運営者の方</h3>
+          <p>解決したい課題：はじめての方が、昔ながらの喫茶店に入るきっかけをつかみにくいこと。</p>
+          <button type="button" class="quiz-start-btn" id="quizStartBtn">試してみる</button>
+        </div>
+
+        <form id="quizForm" style="display:none;" novalidate>
+          <p class="quiz-progress" id="quizProgress" aria-live="polite"></p>
+          <p class="quiz-question" id="quizQuestionText"></p>
+          <ul class="quiz-options" id="quizOptions"></ul>
+          <p class="quiz-warning" id="quizWarning" role="alert"></p>
+          <div class="quiz-nav">
+            <button type="button" id="quizBack">戻る</button>
+            <button type="button" id="quizNext">次へ</button>
+          </div>
+        </form>
+
+        <div id="quizResult" style="display:none;" class="quiz-result" aria-live="polite">
+          <h3 id="resultName" tabindex="-1"></h3>
+          <p class="result-summary" id="resultSummary"></p>
+          <dl class="result-detail-list">
+            <dt>そのタイプになった理由</dt>
+            <dd id="resultReason"></dd>
+            <dt>おすすめ</dt>
+            <dd id="resultRecommend"></dd>
+            <dt>お店の強みとのつながり</dt>
+            <dd id="resultStrength"></dd>
+          </dl>
+          <div class="quiz-result-actions">
+            <a class="btn btn-primary" id="resultCta" href="#morning">関連する節を見る</a>
+            <button type="button" class="btn btn-outline" id="quizRestartBtn">最初からやり直す</button>
+          </div>
+        </div>
+
+        <noscript>
+          <p>この試作デモの操作にはJavaScriptが必要です。JavaScriptが無効な場合でも、お店のご紹介や店舗情報は、このページの他の節から引き続きご覧いただけます。</p>
+        </noscript>
+
+        <p class="disclaimer-box">本機能は店舗運営者向けの試作デモです。現在提供中の正式サービスではありません。入力内容の保存・送信は行いません。ページを閉じると回答内容は消えます。お名前やご連絡先を入力していただく欄はありません。</p>
+      </div>
+
+      <div class="proposal-note" style="margin-top:32px;">
+        <strong>導入アイデア（今後の展開案）：</strong>はじめての方にも、お店での過ごし方を分かりやすくお伝えできます。
+        肥後橋の近くで働く方や、純喫茶が好きな方への、お店の入り口にもなります。
+      </div>
+    </div>
+  </section>
+
+  <!-- 店舗情報 -->
+  <section id="info" class="section-alt" aria-labelledby="info-heading">
+    <div class="container">
+      <p class="eyebrow">SHOP INFORMATION</p>
+      <h2 id="info-heading">店舗情報</h2>
+      <ul class="info-list">
+        <li><span class="term">店舗名</span><span>ジョリー・コアン</span></li>
+        <li>
+          <span class="term">所在地</span>
+          <span>大阪府大阪市西区江戸堀1丁目16-1<br>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図で見る（Googleマップ）</a>
+          </span>
+        </li>
       </ul>
-      <div><a class="btn btn-primary" href="https://coffee-diagnosis-app.netlify.app/" target="_blank" rel="noopener noreferrer">診断を試してみる</a></div>
+      <p class="lead-text source-note">
+        ※ このページは、来店者の感想をもとに、2026年12月22日時点で確認できたことだけを整理したものです。営業時間と定休日は、お店でご確認ください。
+      </p>
     </div>
-  </div>
-</section>
+  </section>
+
+  <!-- 最後のご案内 -->
+  <section class="final-cta" aria-labelledby="final-cta-heading">
+    <div class="container">
+      <h2 id="final-cta-heading">肥後橋で、とけていくアイスのコーヒーフロートを</h2>
+      <p style="color:#ece6df;">営業時間と定休日は、お店でご確認ください。</p>
+      <div class="cta-group">
+        <a class="btn btn-primary" style="background:#fff;color:var(--color-primary);" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図を見る</a>
+      </div>
+    </div>
+  </section>
 
 </main>
 
 <footer class="site-footer">
-  <div class="wrap">
-    <p>eight株式会社</p>
-    <p>本ページおよびリンク先の各ページは、提案用に制作したものです。店舗様からのご依頼で制作したものではなく、各店舗の公式サイトでもありません。</p>
-    <p>&copy; eight Inc.</p>
+  <div class="container">
+    <p>ジョリー・コアン</p>
+    <p>© ジョリー・コアン. All Rights Reserved.</p>
+    <p><a href="#main-content">ページの先頭へ戻る</a></p>
   </div>
 </footer>
+
+<script>
+(function () {
+  "use strict";
+
+  var questions = [
+    {
+      text: "ジョリー・コアンに行くのは、どんなとき？",
+      options: [
+        { label: "ちょっと特別な一杯が、飲みたいとき", cat: "A" },
+        { label: "暑い日に、冷たいものがほしいとき", cat: "B" },
+        { label: "静かに、ゆっくりしたいとき", cat: "C" },
+        { label: "お仕事の合間に、ひと息つきたいとき", cat: "D" }
+      ]
+    },
+    {
+      text: "頼みたいのは？",
+      options: [
+        { label: "バニラアイスのコーヒーフロート", cat: "A" },
+        { label: "キリッと冷えたアイスコーヒー", cat: "B" },
+        { label: "いつもの一杯を、ゆっくり", cat: "C" },
+        { label: "さっと飲める一杯", cat: "D" }
+      ]
+    },
+    {
+      text: "うれしいのは？",
+      options: [
+        { label: "アイスがとけていく様子を、ながめること", cat: "A" },
+        { label: "クラッシュアイスの、ひんやり感", cat: "B" },
+        { label: "高級感のある、落ち着いた内装", cat: "C" },
+        { label: "気さくに話しかけてもらえること", cat: "D" }
+      ]
+    },
+    {
+      text: "お店を出るときの気分は？",
+      options: [
+        { label: "芸術を見たような、満ちたりた気分", cat: "A" },
+        { label: "すっきり、リフレッシュ", cat: "B" },
+        { label: "心が、ゆったり", cat: "C" },
+        { label: "和んで、また次もがんばれる", cat: "D" }
+      ]
+    }
+  ];
+
+  var results = {
+    A: {
+      name: "コーヒーフロートタイプ",
+      summary: "見た目も味わいも、ゆっくり楽しみたい方です。",
+      reason: "特別な一杯、コーヒーフロート、とけていく様子、芸術のような気分に関する回答が多い傾向でした。",
+      recommend: "バニラアイスが少しずつとけていく、コーヒーフロート。",
+      strength: "やわらかめのバニラアイスが少しずつ溶けていく様子が美しく、ちょっとした芸術のようだった、と口コミで書かれています。",
+      ctaHref: "#morning",
+      ctaLabel: "コーヒーフロートを見る"
+    },
+    B: {
+      name: "キリッとアイスタイプ",
+      summary: "冷たい一杯で、すっきりしたい方です。",
+      reason: "冷たいもの、アイスコーヒー、クラッシュアイス、リフレッシュに関する回答が多い傾向でした。",
+      recommend: "キリッと冷えた、アイスコーヒー。",
+      strength: "クラッシュアイス入りのキリッと冷えたコーヒー、と口コミで書かれています。",
+      ctaHref: "#morning",
+      ctaLabel: "コーヒーフロートを見る"
+    },
+    C: {
+      name: "ゆったり純喫茶タイプ",
+      summary: "落ち着いた純喫茶で、静かに過ごしたい方です。",
+      reason: "静かな時間、いつもの一杯、高級感のある内装、ゆったりした気分に関する回答が多い傾向でした。",
+      recommend: "落ち着いた店内で、いつもの一杯を。",
+      strength: "内装に高級感があり、店内は落ち着いた空気が流れている、と口コミで書かれています。",
+      ctaHref: "#concept",
+      ctaLabel: "お店のことを見る"
+    },
+    D: {
+      name: "お仕事のひと息タイプ",
+      summary: "お仕事の合間に、気軽にひと息つきたい方です。",
+      reason: "お仕事の合間、さっと飲める一杯、気さくな会話、和む気分に関する回答が多い傾向でした。",
+      recommend: "肥後橋駅のすぐ近くで、気軽な一杯。",
+      strength: "肥後橋駅すぐの立地で、気さくに話しかけてくれるので和んだ、と口コミで書かれています。",
+      ctaHref: "#strengths",
+      ctaLabel: "お店の強みを見る"
+    }
+  };
+
+  var priorityOrder = ["A", "B", "C", "D"];
+
+  var currentIndex = 0;
+  var answers = new Array(questions.length).fill(null);
+
+  var quizIntro = document.getElementById("quizIntro");
+  var quizStartBtn = document.getElementById("quizStartBtn");
+  var quizForm = document.getElementById("quizForm");
+  var quizProgress = document.getElementById("quizProgress");
+  var quizQuestionText = document.getElementById("quizQuestionText");
+  var quizOptions = document.getElementById("quizOptions");
+  var quizWarning = document.getElementById("quizWarning");
+  var quizBack = document.getElementById("quizBack");
+  var quizNext = document.getElementById("quizNext");
+  var quizResult = document.getElementById("quizResult");
+  var quizRestartBtn = document.getElementById("quizRestartBtn");
+
+  function renderQuestion() {
+    quizWarning.textContent = "";
+    var q = questions[currentIndex];
+    quizProgress.textContent = "質問 " + (currentIndex + 1) + " / " + questions.length;
+    quizQuestionText.textContent = q.text;
+    quizOptions.innerHTML = "";
+
+    q.options.forEach(function (opt, i) {
+      var li = document.createElement("li");
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "quiz-option";
+      btn.textContent = opt.label;
+      var selected = answers[currentIndex] === i;
+      btn.setAttribute("aria-pressed", selected ? "true" : "false");
+      btn.addEventListener("click", function () {
+        answers[currentIndex] = i;
+        var allBtns = quizOptions.querySelectorAll(".quiz-option");
+        allBtns.forEach(function (b) { b.setAttribute("aria-pressed", "false"); });
+        btn.setAttribute("aria-pressed", "true");
+        quizWarning.textContent = "";
+      });
+      li.appendChild(btn);
+      quizOptions.appendChild(li);
+    });
+
+    quizBack.disabled = currentIndex === 0;
+    quizNext.textContent = currentIndex === questions.length - 1 ? "結果を見る" : "次へ";
+  }
+
+  function startQuiz() {
+    currentIndex = 0;
+    answers = new Array(questions.length).fill(null);
+    quizIntro.style.display = "none";
+    quizResult.style.display = "none";
+    quizForm.style.display = "block";
+    renderQuestion();
+  }
+
+  function showResult() {
+    var scores = { A: 0, B: 0, C: 0, D: 0 };
+    answers.forEach(function (ansIndex, qIndex) {
+      if (ansIndex === null) { return; }
+      var cat = questions[qIndex].options[ansIndex].cat;
+      scores[cat] += 1;
+    });
+
+    // 同点の場合は、最後の質問（4問目）で選んだものを優先します。
+    // それでも決まらない場合のみ、A→B→C→Dの順を採用します。
+    var lastCat = null;
+    var lastAnswerIndex = answers[answers.length - 1];
+    if (lastAnswerIndex !== null) {
+      lastCat = questions[questions.length - 1].options[lastAnswerIndex].cat;
+    }
+
+    var maxScore = -1;
+    priorityOrder.forEach(function (cat) {
+      if (scores[cat] > maxScore) { maxScore = scores[cat]; }
+    });
+    var topCats = priorityOrder.filter(function (cat) { return scores[cat] === maxScore; });
+
+    var winner;
+    if (topCats.length === 1) {
+      winner = topCats[0];
+    } else if (lastCat !== null && topCats.indexOf(lastCat) !== -1) {
+      winner = lastCat;
+    } else {
+      winner = topCats[0];
+    }
+
+    var r = results[winner];
+    document.getElementById("resultName").textContent = r.name;
+    document.getElementById("resultSummary").textContent = r.summary;
+    document.getElementById("resultReason").textContent = r.reason;
+    document.getElementById("resultRecommend").textContent = r.recommend;
+    document.getElementById("resultStrength").textContent = r.strength;
+    var cta = document.getElementById("resultCta");
+    cta.href = r.ctaHref;
+    cta.textContent = r.ctaLabel;
+
+    quizForm.style.display = "none";
+    quizResult.style.display = "block";
+    document.getElementById("resultName").focus();
+  }
+
+  quizStartBtn.addEventListener("click", startQuiz);
+
+  quizNext.addEventListener("click", function () {
+    if (answers[currentIndex] === null) {
+      quizWarning.textContent = "選択肢を選んでから次へ進んでください。";
+      return;
+    }
+    if (currentIndex === questions.length - 1) {
+      showResult();
+    } else {
+      currentIndex += 1;
+      renderQuestion();
+    }
+  });
+
+  quizBack.addEventListener("click", function () {
+    if (currentIndex > 0) {
+      currentIndex -= 1;
+      renderQuestion();
+    }
+  });
+
+  quizRestartBtn.addEventListener("click", function () {
+    quizResult.style.display = "none";
+    quizIntro.style.display = "block";
+  });
+})();
+</script>
 
 </body>
 </html>
