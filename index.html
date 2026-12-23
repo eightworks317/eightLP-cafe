@@ -3,19 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ジョリー・コアン｜とけていくアイスと、コーヒーフロート。｜提案用ページ</title>
-<meta name="description" content="大阪・西区江戸堀、肥後橋駅すぐの昔ながらの純喫茶「ジョリー・コアン」。クラッシュアイス入りのコーヒーに、バニラアイスが少しずつとけていくコーヒーフロート。高級感のある内装と、落ち着いた空気。">
+<title>珈琲館 大阪本店｜2枚食べたくなる、ホットケーキ。｜提案用ページ</title>
+<meta name="description" content="大阪・中央区博労町の「珈琲館 大阪本店」。2枚食べたくなるほど美味しいホットケーキ、パンやサンド、カレー、パフェまで幅広いメニュー。広くて静かな、落ち着ける店内。">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#1f2630">
+<meta name="theme-color" content="#2f2016">
 <style>
   :root {
-    --color-primary: #1f2630;      /* 落ち着いた純喫茶の、深い紺色 */
+    --color-primary: #2f2016;      /* 珈琲の、深い茶色 */
     --color-secondary: #fbf6ee;    /* ミルクの白 */
-    --color-roast: #a8763e;         /* コーヒーフロートの、琥珀色 */
-    --color-roast-text: #86582a;    /* 明るい地の上に置く文字用 */
-    --color-roast-btn: #6c4520;     /* 白文字をのせるボタンの地色 */
-    --color-warm: #4a6a7a;         /* クラッシュアイスの、青みの色 */
-    --color-warm-text: #3a5462;
+    --color-roast: #c08a3a;         /* ホットケーキの焼き色 */
+    --color-roast-text: #8f6020;    /* 明るい地の上に置く文字用 */
+    --color-roast-btn: #734c18;     /* 白文字をのせるボタンの地色 */
+    --color-warm: #9a6a3a;         /* メープルシロップの色 */
+    --color-warm-text: #7a5228;
     --color-surface: #f4eee6;
     --color-proposal: #ebe3d9;
     --color-proposal-border: #a39385;
@@ -29,15 +29,15 @@
   * { box-sizing: border-box; }
   html { -webkit-text-size-adjust: 100%; }
 
-  /* ★2026-12-21：背景にうっすら「フロートのグラス」の柄を入れています。
-     コーヒーフロートにちなんで、間をあけて並べています。
+  /* ★2026-12-21：背景にうっすら「ホットケーキとカップ」の柄を入れています。
+     ホットケーキにちなんで、間をあけて並べています。
      ・濃さ　：stroke-opacity の数字（0.09）。1 に近いほど濃くなります
      ・柄の大きさ：background-size の 60px 60px
      ※ 色を敷いている節（強み／週末／診断）には出ません。 */
   body {
     margin: 0;
     background-color: var(--color-secondary);
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%231f2630' stroke-opacity='0.09' stroke-width='0.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 8 l2 18 h8 l2 -18 z M11 12 a5 4 0 0 1 10 0'/%3E%3Cpath d='M36 40 h14 v6 a7 7 0 0 1 -14 0 z'/%3E%3C/g%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%232f2016' stroke-opacity='0.09' stroke-width='0.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 20 a10 3 0 0 0 20 0 M6 16 a10 3 0 0 0 20 0 M6 16 a10 3 0 0 1 20 0'/%3E%3Cpath d='M36 40 h14 v6 a7 7 0 0 1 -14 0 z'/%3E%3C/g%3E%3C/svg%3E");
     background-size: 60px 60px;
     color: var(--color-text);
     font-family: var(--font-sans);
@@ -79,7 +79,7 @@
   .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .hero-overlay {
     position: absolute; inset: 0;
-    background: linear-gradient(180deg, rgba(31,38,48,0.40) 0%, rgba(31,38,48,0.60) 55%, rgba(31,38,48,0.88) 100%);
+    background: linear-gradient(180deg, rgba(47,32,22,0.40) 0%, rgba(47,32,22,0.60) 55%, rgba(47,32,22,0.88) 100%);
   }
   .hero-inner { position: relative; z-index: 2; }
   .hero-eyebrow {
@@ -101,7 +101,7 @@
   }
   .hero-tags span {
     border: 1px solid rgba(248,246,241,0.5);
-    border-radius: 999px; padding: 6px 14px; background: rgba(31,38,48,0.35);
+    border-radius: 999px; padding: 6px 14px; background: rgba(47,32,22,0.35);
   }
 
   .cta-group { display: flex; flex-direction: column; gap: 12px; max-width: 340px; }
@@ -114,7 +114,7 @@
   .btn-primary { background: var(--color-roast-btn); color: #fff; }
   .btn-outline { background: transparent; border-color: var(--color-primary); color: var(--color-primary); }
   .hero .btn-primary { background: var(--color-secondary); color: var(--color-primary); }
-  .hero .btn-outline { border-color: var(--color-secondary); color: var(--color-secondary); background: rgba(31,38,48,0.25); }
+  .hero .btn-outline { border-color: var(--color-secondary); color: var(--color-secondary); background: rgba(47,32,22,0.25); }
   @media (min-width: 560px) { .cta-group { flex-direction: row; max-width: none; } }
 
   /* ---------- 共通 ---------- */
@@ -166,7 +166,7 @@
   .card {
     background: var(--color-secondary); border: 1px solid var(--color-border);
     border-radius: 10px; padding: 22px; min-width: 0;
-    box-shadow: 0 2px 10px rgba(31,38,48,0.05);
+    box-shadow: 0 2px 10px rgba(47,32,22,0.05);
   }
   .card .num { font-size: 12px; color: var(--color-roast-text); letter-spacing: 0.1em; display: block; margin-bottom: 10px; }
   .card p { font-size: 14.5px; color: var(--color-text); margin-bottom: 8px; }
@@ -232,7 +232,7 @@
 
   /* ---------- 地域の節 ---------- */
   .highlight { background: var(--color-primary); color: var(--color-secondary); }
-  .highlight .eyebrow { color: #f2dcb0; }  /* 暗い地の上の、バニラの明るい色 */
+  .highlight .eyebrow { color: #f4d49a; }  /* 暗い地の上の、バターの明るい色 */
   .highlight-grid { display: grid; gap: 28px; align-items: center; }
   @media (min-width: 760px) { .highlight-grid { grid-template-columns: 1.1fr 1fr; } }
   .highlight-visual {
@@ -337,25 +337,25 @@
 
   <!-- ファーストビュー -->
   <section class="hero">
-    <img class="hero-bg" src="images/01_hero_float_16x9.webp" alt="クラッシュアイス入りのコーヒーに、バニラアイスをのせたコーヒーフロートのイメージ画像" fetchpriority="high">
+    <img class="hero-bg" src="images/01_hero_hotcake_16x9.webp" alt="バターをのせたホットケーキと、コーヒーのイメージ画像" fetchpriority="high">
     <div class="hero-overlay" aria-hidden="true"></div>
     <div class="container hero-inner">
-      <p class="hero-eyebrow">ジョリー・コアン — 大阪・西区江戸堀</p>
-      <h1>とけていくアイスと、<br>コーヒーフロート。</h1>
+      <p class="hero-eyebrow">珈琲館 大阪本店 — 大阪・中央区博労町</p>
+      <h1>2枚食べたくなる、<br>ホットケーキ。</h1>
       <p class="hero-lead">
-        大阪・西区江戸堀、肥後橋駅のすぐ近くにある昔ながらの純喫茶です。
-        キリッと冷えたコーヒーに、バニラアイスが少しずつとけていくコーヒーフロート。
-        落ち着いた空気のなかで、肩ひじはらずにひと息。
+        大阪・中央区博労町にある、珈琲館の大阪本店です。
+        美味しそうな匂いにつられて頼みたくなる、ホットケーキ。
+        広くて静かな店内で、お買い物の合間にもゆっくりひと休み。
       </p>
       <p class="hero-tags">
-        <span>コーヒーフロート</span>
-        <span>純喫茶</span>
-        <span>肥後橋・江戸堀</span>
+        <span>ホットケーキ</span>
+        <span>珈琲</span>
+        <span>博労町</span>
       </p>
       <div class="cta-group">
-        <a class="btn btn-primary" href="#morning">コーヒーフロートを見る</a>
-        <a class="btn btn-outline" href="#proposal-quiz">ひと息診断を試す</a>
-        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図を見る</a>
+        <a class="btn btn-primary" href="#morning">メニューを見る</a>
+        <a class="btn btn-outline" href="#proposal-quiz">ひと休み診断を試す</a>
+        <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E9%A4%A8%20%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">地図を見る</a>
       </div>
     </div>
   </section>
@@ -366,28 +366,28 @@
       <div class="story">
         <div>
           <p class="eyebrow">CONCEPT</p>
-          <h2 id="concept-heading">肥後橋のすぐそばの、<br>落ち着いた純喫茶</h2>
+          <h2 id="concept-heading">広くて静かな、<br>博労町の珈琲館</h2>
           <p class="lead-text">
-            ジョリー・コアンは、大阪・西区江戸堀にある昔ながらの純喫茶です。
-            肥後橋駅のすぐ近くで、高級感のある内装の店内には、落ち着いた空気が流れています。
-            気さくに話しかけてもらえて和む、久しぶりに来ても好みを覚えてくれていた、と口コミで書かれています。
+            珈琲館 大阪本店は、大阪・中央区博労町にある喫茶店です。
+            店内は広く、静かで落ち着けて、カウンターには仕切りがあり、隣を気にせずゆっくりできます。
+            24時間ひらいているので深夜にも寄れる、と口コミで書かれています。
           </p>
 
           <div class="name-origin">
-            <span class="en">JOLIE COIN</span>
-            <p class="ja">肥後橋で、<strong>肩ひじはらずにひと息</strong>。</p>
+            <span class="en">COFFEEKAN OSAKA</span>
+            <p class="ja">博労町で、<strong>いつでもひと休み</strong>。</p>
           </div>
 
           <blockquote class="quote">
-            見た目も味わいも、ちょっとした芸術のようでした。
+            2枚食べたいなと思うくらい、美味しかったです。
             <cite>来店者の感想より</cite>
           </blockquote>
         </div>
-        <img class="story-photo" src="images/02_shop_4x3.webp" alt="高級感のある内装の、落ち着いた純喫茶の店内のイメージ画像" loading="lazy">
+        <img class="story-photo" src="images/02_shop_4x3.webp" alt="広くて静かな、落ち着いた喫茶店の店内のイメージ画像" loading="lazy">
       </div>
       <div class="concept-gallery">
-        <img src="images/03_float_close_4x3.webp" alt="バニラアイスが少しずつとけていく、コーヒーフロートのアップのイメージ画像" loading="lazy">
-        <img src="images/04_icecoffee_4x3.webp" alt="グラスのアイスコーヒーのイメージ画像" loading="lazy">
+        <img src="images/03_parfait_4x3.webp" alt="フルーツとクリームのパフェのイメージ画像" loading="lazy">
+        <img src="images/04_sand_4x3.webp" alt="サンドイッチと、カフェショコラのイメージ画像" loading="lazy">
       </div>
     </div>
   </section>
@@ -402,45 +402,45 @@
         <div class="card">
           <img class="card-photo" src="images/02_shop_4x3.webp" alt="店内のイメージ画像" loading="lazy">
           <span class="num">STRENGTH 01</span>
-          <h3>芸術のようなコーヒーフロート</h3>
-          <p>やわらかめのバニラアイスが、<strong>少しずつとけていく</strong>。</p>
-          <p class="value">お客様にとっての価値：見た目も味わいも楽しめる一杯。</p>
+          <h3>2枚食べたいホットケーキ</h3>
+          <p>匂いにつられて頼みたくなる、<strong>美味しさ</strong>。</p>
+          <p class="value">お客様にとっての価値：いつもの珈琲に、ひと皿の楽しみ。</p>
         </div>
         <div class="card">
-          <img class="card-photo" src="images/03_float_close_4x3.webp" alt="コーヒーフロートのイメージ画像" loading="lazy">
+          <img class="card-photo" src="images/03_parfait_4x3.webp" alt="パフェのイメージ画像" loading="lazy">
           <span class="num">STRENGTH 02</span>
-          <h3>高級感のある、落ち着いた店内</h3>
-          <p>昔ながらの純喫茶に、<strong>落ち着いた空気</strong>。</p>
-          <p class="value">お客様にとっての価値：ゆっくり、くつろげる。</p>
+          <h3>幅広いメニュー</h3>
+          <p>パンやサンド、カレー、<strong>パフェやサンデー</strong>まで。</p>
+          <p class="value">お客様にとっての価値：その日の気分で、選べる。</p>
         </div>
         <div class="card">
-          <img class="card-photo" src="images/04_icecoffee_4x3.webp" alt="アイスコーヒーのイメージ画像" loading="lazy">
+          <img class="card-photo" src="images/04_sand_4x3.webp" alt="サンドイッチのイメージ画像" loading="lazy">
           <span class="num">STRENGTH 03</span>
-          <h3>肥後橋駅のすぐ近く</h3>
-          <p>駅からすぐの、<strong>気さくで和むお店</strong>。</p>
-          <p class="value">お客様にとっての価値：お仕事の合間にも、気軽に寄れる。</p>
+          <h3>広くて静かな店内</h3>
+          <p>広い店内に、<strong>仕切りのあるカウンター</strong>。</p>
+          <p class="value">お客様にとっての価値：お買い物の合間にも、ゆっくりできる。</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- コーヒーフロート -->
+  <!-- メニュー -->
   <section id="morning" class="highlight" aria-labelledby="morning-heading">
     <div class="container">
       <div class="highlight-grid">
         <div>
-          <p class="eyebrow">COFFEE FLOAT</p>
-          <h2 id="morning-heading">とけていくアイスを、<br>ながめる一杯</h2>
+          <p class="eyebrow">MENU</p>
+          <h2 id="morning-heading">珈琲と、<br>ひと皿の楽しみ</h2>
           <p style="color:#ece6df;">
             来店者の感想で、確認できることです。
           </p>
           <ul class="highlight-list">
-            <li><b>クラッシュアイスのコーヒー</b>クラッシュアイスの入った、キリッと冷えたコーヒー。</li>
-            <li><b>やわらかめのバニラアイス</b>上にのせたバニラアイスが、少しずつとけていく様子も美しい、と書かれています。</li>
-            <li><b>アイスコーヒーも</b>アイスコーヒーも、美味しくいただけたと書かれています。</li>
+            <li><b>ホットケーキ</b>美味しそうな匂いにつられて頼みたくなり、2枚食べたいと思うくらい美味しい、と書かれています。</li>
+            <li><b>ハウスサンドとカフェショコラ</b>注文してから時間がかからずに届き、どちらもとても美味しかった、と書かれています。</li>
+            <li><b>パフェやサンデー</b>パンやサンド、カレーのほか、パフェやサンデーなどの甘いものも。</li>
           </ul>
         </div>
-        <img class="highlight-visual" src="images/03_float_close_4x3.webp" alt="コーヒーフロートのイメージ画像" loading="lazy">
+        <img class="highlight-visual" src="images/03_parfait_4x3.webp" alt="パフェのイメージ画像" loading="lazy">
       </div>
       <p class="lead-text source-note" style="color:#d6cfc5;">
         ※ この節は、来店者の感想によります。メニューと価格は変わることがあるため、価格は載せていません。最新の内容は、お店でご確認ください。
@@ -452,10 +452,10 @@
   <section id="proposal-quiz" class="proposal-section" aria-labelledby="quiz-heading">
     <div class="container">
       <span class="proposal-tag">INTERACTIVE PROTOTYPE｜動く新サービス試作</span>
-      <h2 id="quiz-heading">わたしの、ジョリー・コアンのひと息診断（試作）</h2>
+      <h2 id="quiz-heading">わたしの、珈琲館 大阪本店のひと休み診断（試作）</h2>
       <p class="lead-text">
-        とけていくアイスのコーヒーフロート、落ち着いた純喫茶。
-        いくつかの質問に答えると、きょうのあなたに合うひと息を案内する診断を試作しました。
+        ホットケーキ、ハウスサンド、パフェ、広くて静かな店内。
+        いくつかの質問に答えると、きょうのあなたに合うひと休みを案内する診断を試作しました。
         これは店舗運営者向けの新サービス提案・導入アイデアであり、現在提供中のサービスではありません。
       </p>
 
@@ -508,7 +508,7 @@
 
       <div class="proposal-note" style="margin-top:32px;">
         <strong>導入アイデア（今後の展開案）：</strong>はじめての方にも、お店での過ごし方を分かりやすくお伝えできます。
-        肥後橋の近くで働く方や、純喫茶が好きな方への、お店の入り口にもなります。
+        博労町の近くで働く方や、お買い物に来る方への、お店の入り口にもなります。
       </div>
     </div>
   </section>
@@ -519,11 +519,11 @@
       <p class="eyebrow">SHOP INFORMATION</p>
       <h2 id="info-heading">店舗情報</h2>
       <ul class="info-list">
-        <li><span class="term">店舗名</span><span>ジョリー・コアン</span></li>
+        <li><span class="term">店舗名</span><span>珈琲館 大阪本店</span></li>
         <li>
           <span class="term">所在地</span>
-          <span>大阪府大阪市西区江戸堀1丁目16-1<br>
-            <a href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図で見る（Googleマップ）</a>
+          <span>大阪府大阪市中央区博労町2丁目2-13 大阪堺筋ビル 1階<br>
+            <a href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E9%A4%A8%20%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">地図で見る（Googleマップ）</a>
           </span>
         </li>
       </ul>
@@ -536,10 +536,10 @@
   <!-- 最後のご案内 -->
   <section class="final-cta" aria-labelledby="final-cta-heading">
     <div class="container">
-      <h2 id="final-cta-heading">肥後橋で、とけていくアイスのコーヒーフロートを</h2>
+      <h2 id="final-cta-heading">博労町で、2枚食べたくなるホットケーキを</h2>
       <p style="color:#ece6df;">営業時間と定休日は、お店でご確認ください。</p>
       <div class="cta-group">
-        <a class="btn btn-primary" style="background:#fff;color:var(--color-primary);" href="https://www.google.com/maps/search/?api=1&query=%E3%82%B8%E3%83%A7%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%B3%E3%82%A2%E3%83%B3%20%E8%A5%BF%E5%8C%BA%E6%B1%9F%E6%88%B8%E5%A0%80" target="_blank" rel="noopener noreferrer">地図を見る</a>
+        <a class="btn btn-primary" style="background:#fff;color:var(--color-primary);" href="https://www.google.com/maps/search/?api=1&query=%E7%8F%88%E7%90%B2%E9%A4%A8%20%E5%A4%A7%E9%98%AA%E6%9C%AC%E5%BA%97" target="_blank" rel="noopener noreferrer">地図を見る</a>
       </div>
     </div>
   </section>
@@ -548,8 +548,8 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>ジョリー・コアン</p>
-    <p>© ジョリー・コアン. All Rights Reserved.</p>
+    <p>珈琲館 大阪本店</p>
+    <p>© 珈琲館 大阪本店. All Rights Reserved.</p>
     <p><a href="#main-content">ページの先頭へ戻る</a></p>
   </div>
 </footer>
@@ -560,77 +560,77 @@
 
   var questions = [
     {
-      text: "ジョリー・コアンに行くのは、どんなとき？",
+      text: "珈琲館 大阪本店に行くのは、どんなとき？",
       options: [
-        { label: "ちょっと特別な一杯が、飲みたいとき", cat: "A" },
-        { label: "暑い日に、冷たいものがほしいとき", cat: "B" },
-        { label: "静かに、ゆっくりしたいとき", cat: "C" },
-        { label: "お仕事の合間に、ひと息つきたいとき", cat: "D" }
+        { label: "甘いものが、食べたいとき", cat: "A" },
+        { label: "おなかが、すいたとき", cat: "B" },
+        { label: "お買い物の合間に、ひと休みしたいとき", cat: "C" },
+        { label: "夜おそくに、寄りたいとき", cat: "D" }
       ]
     },
     {
       text: "頼みたいのは？",
       options: [
-        { label: "バニラアイスのコーヒーフロート", cat: "A" },
-        { label: "キリッと冷えたアイスコーヒー", cat: "B" },
-        { label: "いつもの一杯を、ゆっくり", cat: "C" },
-        { label: "さっと飲める一杯", cat: "D" }
+        { label: "ホットケーキ", cat: "A" },
+        { label: "カレーやサンド", cat: "B" },
+        { label: "パフェやサンデー", cat: "C" },
+        { label: "カフェショコラとハウスサンド", cat: "D" }
       ]
     },
     {
       text: "うれしいのは？",
       options: [
-        { label: "アイスがとけていく様子を、ながめること", cat: "A" },
-        { label: "クラッシュアイスの、ひんやり感", cat: "B" },
-        { label: "高級感のある、落ち着いた内装", cat: "C" },
-        { label: "気さくに話しかけてもらえること", cat: "D" }
+        { label: "焼きたての、いい匂い", cat: "A" },
+        { label: "幅広いメニューから、選べること", cat: "B" },
+        { label: "広くて、静かな店内", cat: "C" },
+        { label: "注文してから、すぐ届くこと", cat: "D" }
       ]
     },
     {
-      text: "お店を出るときの気分は？",
+      text: "あなたにとっての喫茶店は？",
       options: [
-        { label: "芸術を見たような、満ちたりた気分", cat: "A" },
-        { label: "すっきり、リフレッシュ", cat: "B" },
-        { label: "心が、ゆったり", cat: "C" },
-        { label: "和んで、また次もがんばれる", cat: "D" }
+        { label: "いつもの珈琲に、ちょっとごほうび", cat: "A" },
+        { label: "しっかり食べられる場所", cat: "B" },
+        { label: "気分を落ち着ける場所", cat: "C" },
+        { label: "時間を気にせず、寄れる場所", cat: "D" }
       ]
     }
   ];
 
   var results = {
     A: {
-      name: "コーヒーフロートタイプ",
-      summary: "見た目も味わいも、ゆっくり楽しみたい方です。",
-      reason: "特別な一杯、コーヒーフロート、とけていく様子、芸術のような気分に関する回答が多い傾向でした。",
-      recommend: "バニラアイスが少しずつとけていく、コーヒーフロート。",
-      strength: "やわらかめのバニラアイスが少しずつ溶けていく様子が美しく、ちょっとした芸術のようだった、と口コミで書かれています。",
+      name: "ホットケーキタイプ",
+      summary: "いつもの珈琲に、甘いごほうびをそえたい方です。",
+      reason: "甘いもの、ホットケーキ、いい匂い、ちょっとごほうびに関する回答が多い傾向でした。",
+      recommend: "2枚食べたくなる、ホットケーキ。",
+      strength: "美味しそうな匂いにつられてホットケーキを注文し、2枚食べたいと思うくらい美味しかった、と口コミで書かれています。",
       ctaHref: "#morning",
-      ctaLabel: "コーヒーフロートを見る"
+      ctaLabel: "メニューを見る"
     },
     B: {
-      name: "キリッとアイスタイプ",
-      summary: "冷たい一杯で、すっきりしたい方です。",
-      reason: "冷たいもの、アイスコーヒー、クラッシュアイス、リフレッシュに関する回答が多い傾向でした。",
-      recommend: "キリッと冷えた、アイスコーヒー。",
-      strength: "クラッシュアイス入りのキリッと冷えたコーヒー、と口コミで書かれています。",
+      name: "しっかりごはんタイプ",
+      summary: "幅広いメニューから、しっかり食べたい方です。",
+      reason: "おなかがすいた、カレーやサンド、幅広いメニュー、しっかり食べるに関する回答が多い傾向でした。",
+      recommend: "カレーやサンドで、しっかりごはん。",
+      strength: "パン、サンドなどの軽食やカレー、パフェやサンデーなど幅広いメニュー、と口コミで書かれています。",
       ctaHref: "#morning",
-      ctaLabel: "コーヒーフロートを見る"
+      ctaLabel: "メニューを見る"
     },
     C: {
-      name: "ゆったり純喫茶タイプ",
-      summary: "落ち着いた純喫茶で、静かに過ごしたい方です。",
-      reason: "静かな時間、いつもの一杯、高級感のある内装、ゆったりした気分に関する回答が多い傾向でした。",
-      recommend: "落ち着いた店内で、いつもの一杯を。",
-      strength: "内装に高級感があり、店内は落ち着いた空気が流れている、と口コミで書かれています。",
+      name: "お買い物ひと休みタイプ",
+      summary: "お買い物の合間に、静かな店内でひと休みしたい方です。",
+      reason: "お買い物の合間、パフェやサンデー、広くて静かな店内、気分を落ち着けるに関する回答が多い傾向でした。",
+      recommend: "パフェやサンデーで、ほっとひと休み。",
+      strength: "あれこれ見てからのひと休みや、迷ったときのクールダウンに寄る、静かで落ち着ける店内、と口コミで書かれています。",
       ctaHref: "#concept",
       ctaLabel: "お店のことを見る"
     },
     D: {
-      name: "お仕事のひと息タイプ",
-      summary: "お仕事の合間に、気軽にひと息つきたい方です。",
-      reason: "お仕事の合間、さっと飲める一杯、気さくな会話、和む気分に関する回答が多い傾向でした。",
-      recommend: "肥後橋駅のすぐ近くで、気軽な一杯。",
-      strength: "肥後橋駅すぐの立地で、気さくに話しかけてくれるので和んだ、と口コミで書かれています。",
+      name: "夜ふかしひと息タイプ",
+      summary: "時間を気にせず、好きなときに寄りたい方です。",
+      reason: "夜おそく、カフェショコラとハウスサンド、すぐ届く、時間を気にせずに関する回答が多い傾向でした。",
+      recommend: "カフェショコラと、ハウスサンド。",
+      strength: "深夜に行ってみて、カフェショコラとハウスサンドがどちらもとても美味しかった、と口コミで書かれています。",
       ctaHref: "#strengths",
       ctaLabel: "お店の強みを見る"
     }
